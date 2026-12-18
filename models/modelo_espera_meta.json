@@ -1,0 +1,42 @@
+{
+  "origen_de_los_datos": "sintetico",
+  "metodo_elegido": "mediana_por_area_y_turno",
+  "variables_predictoras": [
+    "area",
+    "turno"
+  ],
+  "fecha_entrenamiento": "2026-12-15T19:19:37",
+  "metricas_evaluacion_temporal": {
+    "mae_baseline": 4.53,
+    "mae_modelo": 4.2191,
+    "mae_mediana_area_turno": 4.205,
+    "mae_metodo_elegido": 4.205,
+    "metodo_elegido": "mediana_por_area_y_turno",
+    "mejora_del_modelo_vs_base_dias": 0.3109,
+    "mejora_elegido_vs_base_dias": 0.325,
+    "n_entrenamiento": 767,
+    "n_prueba": 200,
+    "n_purgadas": 33,
+    "fecha_corte": "2026-02-12",
+    "cobertura_rango_prueba": 0.82,
+    "rango": "percentiles 10-90",
+    "n_total": 1000,
+    "periodo_meses": null,
+    "datos_desde": "2025-01-01",
+    "datos_hasta": "2026-07-06",
+    "n_pendientes": 60,
+    "proporcion_pendientes": 0.0566,
+    "pendientes_mediana_dias": 59.0,
+    "pendientes_max_dias": 70
+  },
+  "avisos": [
+    "⚠️ DATOS FICTICIOS: este resultado proviene de datos sintéticos generados para probar el sistema. No representa al IAJU.",
+    "El modelo no está validado para el IAJU. Debe evaluarse con información histórica real antes de usarse en decisiones."
+  ],
+  "versiones": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5"
+  },
+  "nota": "Las métricas provienen de la separación temporal (entrenamiento antiguo, prueba reciente). El modelo final se reajustó con todos los datos disponibles. El rango es orientativo: va del percentil 10 al 90 de las esperas históricas de ese grupo. No garantiza que la espera real quede dentro de él."
+}

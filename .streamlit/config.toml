@@ -1,0 +1,22 @@
+# Configuración local de Streamlit (IAJU - módulo predictivo)
+# Privacidad y uso local: sin estadísticas de uso, sin pregunta de correo y el
+# servidor solo escucha en este equipo (127.0.0.1).
+
+[browser]
+gatherUsageStats = false
+serverAddress = "127.0.0.1"
+
+[server]
+address = "127.0.0.1"
+port = 8501
+headless = true
+showEmailPrompt = false
+fileWatcherType = "none"
+maxUploadSize = 20
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#1F4E79"

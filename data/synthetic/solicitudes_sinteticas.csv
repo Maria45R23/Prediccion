@@ -1,0 +1,1061 @@
+﻿id_solicitud,area,turno,asistencia,responsable,fecha_solicitud,fecha_primera_atencion,espera_dias
+SOL-00001,Psicología,Matutino,No asistió,RESP-PSI-1,2025-01-01,2025-01-24,23
+SOL-00002,Fisioterapia,Matutino,Asistió,RESP-FIS-4,2025-01-02,2025-01-17,15
+SOL-00003,Psicología,Matutino,Asistió,RESP-PSI-1,2025-01-02,2025-02-05,34
+SOL-00004,Psicología,Matutino,Asistió,RESP-PSI-2,2025-01-02,2025-02-06,35
+SOL-00005,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-01-03,2025-01-13,10
+SOL-00006,Psicología,Matutino,Asistió,RESP-PSI-3,2025-01-03,2025-01-27,24
+SOL-00007,Psicología,Vespertino,No asistió,RESP-PSI-2,2025-01-03,2025-02-10,38
+SOL-00008,Psicología,Matutino,Asistió,RESP-PSI-1,2025-01-03,2025-01-23,20
+SOL-00009,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-01-06,2025-01-15,9
+SOL-00010,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-01-06,2025-01-24,18
+SOL-00011,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-01-06,2025-02-04,29
+SOL-00012,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-01-07,2025-01-31,24
+SOL-00013,Psicología,Matutino,No asistió,RESP-PSI-1,2025-01-08,2025-01-22,14
+SOL-00014,Psicología,Vespertino,Asistió,RESP-PSI-3,2025-01-08,2025-01-23,15
+SOL-00015,Fisioterapia,Matutino,No asistió,RESP-FIS-2,2025-01-08,2025-01-20,12
+SOL-00016,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-01-08,2025-01-14,6
+SOL-00017,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-01-09,2025-01-28,19
+SOL-00018,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-01-09,2025-01-16,7
+SOL-00019,Psicología,Matutino,Asistió,RESP-PSI-2,2025-01-09,2025-01-30,21
+SOL-00020,Psicología,Matutino,No asistió,RESP-PSI-2,2025-01-10,2025-01-30,20
+SOL-00021,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-01-10,2025-02-05,26
+SOL-00022,Fisioterapia,Vespertino,No asistió,RESP-FIS-2,2025-01-13,2025-02-14,32
+SOL-00023,Psicología,Vespertino,No asistió,RESP-PSI-3,2025-01-13,2025-02-20,38
+SOL-00024,Psicología,Matutino,Asistió,RESP-PSI-1,2025-01-14,2025-02-10,27
+SOL-00025,Psicología,Vespertino,Asistió,RESP-PSI-3,2025-01-14,2025-02-10,27
+SOL-00026,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-01-14,2025-01-22,8
+SOL-00027,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2025-01-15,2025-02-07,23
+SOL-00028,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-01-15,2025-01-27,12
+SOL-00029,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-01-16,2025-01-23,7
+SOL-00030,Psicología,Matutino,No asistió,RESP-PSI-3,2025-01-16,2025-02-12,27
+SOL-00031,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-01-16,2025-01-31,15
+SOL-00032,Psicología,Vespertino,Asistió,RESP-PSI-3,2025-01-16,2025-02-18,33
+SOL-00033,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-01-16,2025-01-27,11
+SOL-00034,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-01-17,2025-02-04,18
+SOL-00035,Fisioterapia,Matutino,No asistió,RESP-FIS-2,2025-01-17,2025-02-19,33
+SOL-00036,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-01-17,2025-01-24,7
+SOL-00037,Nutrición,Matutino,No asistió,RESP-NUT-3,2025-01-20,2025-01-29,9
+SOL-00038,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-01-20,2025-02-06,17
+SOL-00039,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-01-20,2025-01-28,8
+SOL-00040,Psicología,Matutino,Asistió,RESP-PSI-1,2025-01-20,2025-02-14,25
+SOL-00041,Fisioterapia,Matutino,No asistió,RESP-FIS-3,2025-01-21,2025-02-10,20
+SOL-00042,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-01-21,2025-03-03,41
+SOL-00043,Psicología,Vespertino,No asistió,RESP-PSI-1,2025-01-21,2025-03-11,49
+SOL-00044,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-01-21,2025-01-31,10
+SOL-00045,Psicología,Matutino,Asistió,RESP-PSI-2,2025-01-21,2025-02-25,35
+SOL-00046,Psicología,Matutino,Asistió,RESP-PSI-1,2025-01-22,2025-02-12,21
+SOL-00047,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-01-22,2025-02-14,23
+SOL-00048,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-01-22,2025-01-30,8
+SOL-00049,Psicología,Vespertino,No asistió,RESP-PSI-1,2025-01-22,2025-03-07,44
+SOL-00050,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-01-23,2025-02-11,19
+SOL-00051,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-01-23,2025-02-03,11
+SOL-00052,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-01-23,2025-01-27,4
+SOL-00053,Psicología,Matutino,Asistió,RESP-PSI-1,2025-01-23,2025-02-14,22
+SOL-00054,Psicología,Matutino,No asistió,RESP-PSI-1,2025-01-24,2025-03-05,40
+SOL-00055,Psicología,Matutino,Asistió,RESP-PSI-2,2025-01-24,2025-02-25,32
+SOL-00056,Psicología,Vespertino,No asistió,RESP-PSI-2,2025-01-24,2025-02-26,33
+SOL-00057,Fisioterapia,Vespertino,No asistió,RESP-FIS-1,2025-01-24,2025-02-24,31
+SOL-00058,Fisioterapia,Matutino,No asistió,RESP-FIS-1,2025-01-27,2025-02-17,21
+SOL-00059,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-01-27,2025-02-10,14
+SOL-00060,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-01-27,2025-02-10,14
+SOL-00061,Psicología,Vespertino,No asistió,RESP-PSI-1,2025-01-27,2025-03-19,51
+SOL-00062,Fisioterapia,Vespertino,Asistió,RESP-FIS-3,2025-01-27,2025-02-19,23
+SOL-00063,Fisioterapia,Matutino,No asistió,RESP-FIS-3,2025-01-27,2025-02-20,24
+SOL-00064,Psicología,Vespertino,Asistió,RESP-PSI-3,2025-01-29,2025-02-25,27
+SOL-00065,Psicología,Matutino,No asistió,RESP-PSI-3,2025-01-29,2025-02-19,21
+SOL-00066,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2025-01-29,2025-03-07,37
+SOL-00067,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-01-30,2025-02-18,19
+SOL-00068,Nutrición,Vespertino,No asistió,RESP-NUT-3,2025-01-30,2025-02-12,13
+SOL-00069,Nutrición,Matutino,No asistió,RESP-NUT-1,2025-01-30,2025-02-10,11
+SOL-00070,Fisioterapia,Matutino,No asistió,RESP-FIS-1,2025-01-30,2025-02-13,14
+SOL-00071,Nutrición,Vespertino,No asistió,RESP-NUT-2,2025-01-30,2025-02-10,11
+SOL-00072,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2025-01-31,2025-03-05,33
+SOL-00073,Psicología,Matutino,Asistió,RESP-PSI-1,2025-01-31,2025-03-04,32
+SOL-00074,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-02-04,2025-02-10,6
+SOL-00075,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-02-04,2025-02-11,7
+SOL-00076,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-02-04,2025-02-17,13
+SOL-00077,Nutrición,Matutino,No asistió,RESP-NUT-1,2025-02-04,2025-02-10,6
+SOL-00078,Psicología,Matutino,Asistió,RESP-PSI-1,2025-02-04,2025-02-17,13
+SOL-00079,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-02-04,2025-03-07,31
+SOL-00080,Psicología,Matutino,Asistió,RESP-PSI-2,2025-02-04,2025-03-03,27
+SOL-00081,Psicología,Matutino,Asistió,RESP-PSI-2,2025-02-05,2025-02-25,20
+SOL-00082,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-02-05,2025-02-19,14
+SOL-00083,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-02-05,2025-03-12,35
+SOL-00084,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-02-05,2025-02-12,7
+SOL-00085,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-02-06,2025-02-18,12
+SOL-00086,Nutrición,Vespertino,No asistió,RESP-NUT-2,2025-02-06,2025-02-17,11
+SOL-00087,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-02-06,2025-03-04,26
+SOL-00088,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2025-02-07,2025-02-24,17
+SOL-00089,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-02-10,2025-02-17,7
+SOL-00090,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-02-10,2025-03-03,21
+SOL-00091,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-02-11,2025-02-17,6
+SOL-00092,Psicología,Vespertino,No asistió,RESP-PSI-1,2025-02-11,2025-02-25,14
+SOL-00093,Fisioterapia,Matutino,Asistió,RESP-FIS-4,2025-02-12,2025-03-03,19
+SOL-00094,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-02-14,2025-03-03,17
+SOL-00095,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-02-14,2025-02-24,10
+SOL-00096,Psicología,Matutino,No asistió,RESP-PSI-1,2025-02-14,2025-03-10,24
+SOL-00097,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-02-14,2025-02-27,13
+SOL-00098,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-02-17,2025-02-28,11
+SOL-00099,Nutrición,Vespertino,No asistió,RESP-NUT-3,2025-02-17,2025-02-25,8
+SOL-00100,Psicología,Matutino,Asistió,RESP-PSI-2,2025-02-17,2025-03-07,18
+SOL-00101,Psicología,Matutino,Asistió,RESP-PSI-2,2025-02-17,2025-03-10,21
+SOL-00102,Psicología,Matutino,Asistió,RESP-PSI-3,2025-02-18,2025-04-02,43
+SOL-00103,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-02-18,2025-02-24,6
+SOL-00104,Psicología,Vespertino,No asistió,RESP-PSI-1,2025-02-18,2025-03-19,29
+SOL-00105,Psicología,Matutino,Asistió,RESP-PSI-1,2025-02-18,2025-03-03,13
+SOL-00106,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-02-18,2025-03-13,23
+SOL-00107,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-02-19,2025-03-03,12
+SOL-00108,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-02-19,2025-02-24,5
+SOL-00109,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-02-19,2025-02-28,9
+SOL-00110,Psicología,Matutino,Asistió,RESP-PSI-1,2025-02-19,2025-03-10,19
+SOL-00111,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-02-19,2025-02-26,7
+SOL-00112,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-02-19,2025-02-28,9
+SOL-00113,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-02-20,2025-03-05,13
+SOL-00114,Fisioterapia,Vespertino,Asistió,RESP-FIS-4,2025-02-20,2025-03-19,27
+SOL-00115,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-02-20,2025-03-03,11
+SOL-00116,Psicología,Matutino,Asistió,RESP-PSI-1,2025-02-20,2025-03-13,21
+SOL-00117,Psicología,Matutino,Asistió,RESP-PSI-2,2025-02-20,2025-03-25,33
+SOL-00118,Psicología,Vespertino,No asistió,RESP-PSI-2,2025-02-21,2025-04-07,45
+SOL-00119,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-02-21,2025-03-14,21
+SOL-00120,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-02-24,2025-03-13,17
+SOL-00121,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-02-24,2025-03-13,17
+SOL-00122,Psicología,Matutino,No asistió,RESP-PSI-1,2025-02-24,2025-03-20,24
+SOL-00123,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-02-24,2025-02-28,4
+SOL-00124,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-02-24,2025-03-12,16
+SOL-00125,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-02-25,2025-03-13,16
+SOL-00126,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-02-25,2025-03-17,20
+SOL-00127,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-02-25,2025-03-10,13
+SOL-00128,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-02-26,2025-03-07,9
+SOL-00129,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-02-26,2025-03-06,8
+SOL-00130,Fisioterapia,Vespertino,Asistió,RESP-FIS-3,2025-02-26,2025-03-17,19
+SOL-00131,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-02-27,2025-03-05,6
+SOL-00132,Psicología,Matutino,Asistió,RESP-PSI-1,2025-02-27,2025-03-14,15
+SOL-00133,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-02-28,2025-03-24,24
+SOL-00134,Nutrición,Vespertino,No asistió,RESP-NUT-1,2025-02-28,2025-03-13,13
+SOL-00135,Fisioterapia,Vespertino,No asistió,RESP-FIS-1,2025-02-28,2025-03-11,11
+SOL-00136,Nutrición,Matutino,Asistió,RESP-NUT-3,2025-03-03,2025-03-13,10
+SOL-00137,Psicología,Matutino,Asistió,RESP-PSI-2,2025-03-04,2025-03-24,20
+SOL-00138,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-03-04,2025-03-20,16
+SOL-00139,Psicología,Matutino,Asistió,RESP-PSI-1,2025-03-04,2025-03-31,27
+SOL-00140,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-03-04,2025-03-17,13
+SOL-00141,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-03-05,2025-03-19,14
+SOL-00142,Fisioterapia,Vespertino,Asistió,RESP-FIS-3,2025-03-05,2025-03-31,26
+SOL-00143,Psicología,Vespertino,Asistió,RESP-PSI-3,2025-03-05,2025-04-01,27
+SOL-00144,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-03-06,2025-03-26,20
+SOL-00145,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-03-07,2025-03-17,10
+SOL-00146,Nutrición,Matutino,Asistió,RESP-NUT-3,2025-03-07,2025-03-24,17
+SOL-00147,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-03-07,2025-03-17,10
+SOL-00148,Fisioterapia,Vespertino,No asistió,RESP-FIS-2,2025-03-10,2025-03-31,21
+SOL-00149,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-03-10,2025-03-18,8
+SOL-00150,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-03-10,2025-03-17,7
+SOL-00151,Psicología,Matutino,Asistió,RESP-PSI-1,2025-03-10,2025-04-11,32
+SOL-00152,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-03-11,2025-04-07,27
+SOL-00153,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-03-12,2025-03-17,5
+SOL-00154,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-03-12,2025-04-01,20
+SOL-00155,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-03-13,2025-03-19,6
+SOL-00156,Psicología,Matutino,Asistió,RESP-PSI-3,2025-03-13,2025-04-16,34
+SOL-00157,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-03-13,2025-03-20,7
+SOL-00158,Psicología,Matutino,Asistió,RESP-PSI-2,2025-03-14,2025-04-07,24
+SOL-00159,Psicología,Matutino,Asistió,RESP-PSI-2,2025-03-14,2025-04-15,32
+SOL-00160,Psicología,Vespertino,No asistió,RESP-PSI-2,2025-03-17,2025-04-04,18
+SOL-00161,Nutrición,Matutino,Asistió,RESP-NUT-3,2025-03-17,2025-03-24,7
+SOL-00162,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-03-18,2025-04-10,23
+SOL-00163,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-03-18,2025-03-31,13
+SOL-00164,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-03-18,2025-03-24,6
+SOL-00165,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-03-19,2025-03-27,8
+SOL-00166,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-03-19,2025-04-09,21
+SOL-00167,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-03-19,2025-04-08,20
+SOL-00168,Psicología,Matutino,Asistió,RESP-PSI-3,2025-03-19,2025-04-07,19
+SOL-00169,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-03-19,2025-03-24,5
+SOL-00170,Psicología,Matutino,Asistió,RESP-PSI-3,2025-03-20,2025-04-07,18
+SOL-00171,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-03-20,2025-03-27,7
+SOL-00172,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-03-21,2025-04-14,24
+SOL-00173,Nutrición,Matutino,No asistió,RESP-NUT-3,2025-03-24,2025-03-31,7
+SOL-00174,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-03-24,2025-05-06,43
+SOL-00175,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-03-25,2025-03-31,6
+SOL-00176,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-03-25,2025-03-31,6
+SOL-00177,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-03-26,2025-04-21,26
+SOL-00178,Psicología,Matutino,Asistió,RESP-PSI-1,2025-03-26,2025-04-18,23
+SOL-00179,Psicología,Matutino,Asistió,RESP-PSI-2,2025-03-26,2025-04-14,19
+SOL-00180,Psicología,Matutino,Asistió,RESP-PSI-2,2025-03-27,2025-04-16,20
+SOL-00181,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-03-28,2025-05-06,39
+SOL-00182,Psicología,Matutino,No asistió,RESP-PSI-1,2025-03-28,2025-05-02,35
+SOL-00183,Fisioterapia,Matutino,No asistió,RESP-FIS-2,2025-03-31,2025-04-11,11
+SOL-00184,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-04-01,2025-04-08,7
+SOL-00185,Psicología,Matutino,No asistió,RESP-PSI-1,2025-04-01,2025-04-23,22
+SOL-00186,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-04-02,2025-04-21,19
+SOL-00187,Fisioterapia,Matutino,No asistió,RESP-FIS-1,2025-04-02,2025-04-16,14
+SOL-00188,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-04-03,2025-04-11,8
+SOL-00189,Psicología,Matutino,No asistió,RESP-PSI-1,2025-04-03,2025-05-05,32
+SOL-00190,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-04-04,2025-04-16,12
+SOL-00191,Psicología,Matutino,No asistió,RESP-PSI-1,2025-04-04,2025-04-23,19
+SOL-00192,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-04-07,2025-04-14,7
+SOL-00193,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-04-07,2025-04-17,10
+SOL-00194,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-04-07,2025-04-28,21
+SOL-00195,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-04-07,2025-04-17,10
+SOL-00196,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-04-07,2025-04-14,7
+SOL-00197,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-04-08,2025-04-18,10
+SOL-00198,Psicología,Vespertino,Asistió,RESP-PSI-3,2025-04-08,2025-04-25,17
+SOL-00199,Nutrición,Matutino,No asistió,RESP-NUT-1,2025-04-08,2025-04-21,13
+SOL-00200,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-04-08,2025-04-16,8
+SOL-00201,Psicología,Vespertino,No asistió,RESP-PSI-1,2025-04-08,2025-05-21,43
+SOL-00202,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-04-08,2025-04-28,20
+SOL-00203,Fisioterapia,Vespertino,No asistió,RESP-FIS-1,2025-04-08,2025-04-28,20
+SOL-00204,Nutrición,Vespertino,No asistió,RESP-NUT-1,2025-04-09,2025-04-28,19
+SOL-00205,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-04-09,2025-04-14,5
+SOL-00206,Nutrición,Matutino,Asistió,RESP-NUT-3,2025-04-09,2025-04-14,5
+SOL-00207,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-04-09,2025-04-22,13
+SOL-00208,Psicología,Matutino,No asistió,RESP-PSI-2,2025-04-10,2025-04-28,18
+SOL-00209,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-04-10,2025-04-17,7
+SOL-00210,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-04-10,2025-04-21,11
+SOL-00211,Psicología,Vespertino,No asistió,RESP-PSI-1,2025-04-11,2025-05-08,27
+SOL-00212,Fisioterapia,Vespertino,Asistió,RESP-FIS-4,2025-04-11,2025-04-23,12
+SOL-00213,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-04-11,2025-04-21,10
+SOL-00214,Psicología,Matutino,Asistió,RESP-PSI-3,2025-04-11,2025-05-06,25
+SOL-00215,Psicología,Matutino,No asistió,RESP-PSI-3,2025-04-14,2025-04-29,15
+SOL-00216,Psicología,Matutino,Asistió,RESP-PSI-1,2025-04-14,2025-04-30,16
+SOL-00217,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-04-14,2025-04-21,7
+SOL-00218,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-04-15,2025-04-21,6
+SOL-00219,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-04-15,2025-05-06,21
+SOL-00220,Fisioterapia,Matutino,No asistió,RESP-FIS-2,2025-04-15,2025-04-30,15
+SOL-00221,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-04-16,2025-04-22,6
+SOL-00222,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-04-17,2025-04-30,13
+SOL-00223,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-04-17,2025-05-12,25
+SOL-00224,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-04-17,2025-05-06,19
+SOL-00225,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-04-17,2025-04-28,11
+SOL-00226,Psicología,Vespertino,No asistió,RESP-PSI-1,2025-04-18,2025-05-28,40
+SOL-00227,Nutrición,Matutino,Asistió,RESP-NUT-3,2025-04-18,2025-04-24,6
+SOL-00228,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-04-21,2025-05-08,17
+SOL-00229,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-04-21,2025-05-13,22
+SOL-00230,Nutrición,Matutino,Asistió,RESP-NUT-3,2025-04-21,2025-04-29,8
+SOL-00231,Nutrición,Matutino,No asistió,RESP-NUT-1,2025-04-23,2025-05-05,12
+SOL-00232,Fisioterapia,Vespertino,Asistió,RESP-FIS-3,2025-04-23,2025-05-12,19
+SOL-00233,Psicología,Matutino,No asistió,RESP-PSI-1,2025-04-25,2025-05-06,11
+SOL-00234,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2025-04-25,2025-05-14,19
+SOL-00235,Psicología,Matutino,Asistió,RESP-PSI-2,2025-04-25,2025-05-27,32
+SOL-00236,Psicología,Matutino,Asistió,RESP-PSI-1,2025-04-25,2025-05-14,19
+SOL-00237,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-04-25,2025-05-15,20
+SOL-00238,Psicología,Matutino,Asistió,RESP-PSI-1,2025-04-30,2025-05-16,16
+SOL-00239,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-04-30,2025-05-05,5
+SOL-00240,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-05-01,2025-05-08,7
+SOL-00241,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-05-01,2025-05-14,13
+SOL-00242,Psicología,Matutino,Asistió,RESP-PSI-1,2025-05-02,2025-05-21,19
+SOL-00243,Nutrición,Matutino,No asistió,RESP-NUT-1,2025-05-02,2025-05-13,11
+SOL-00244,Fisioterapia,Matutino,No asistió,RESP-FIS-1,2025-05-02,2025-05-09,7
+SOL-00245,Psicología,Matutino,Asistió,RESP-PSI-1,2025-05-06,2025-05-19,13
+SOL-00246,Psicología,Matutino,Asistió,RESP-PSI-1,2025-05-07,2025-05-22,15
+SOL-00247,Psicología,Vespertino,No asistió,RESP-PSI-1,2025-05-07,2025-06-02,26
+SOL-00248,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-05-07,2025-05-19,12
+SOL-00249,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-05-08,2025-06-03,26
+SOL-00250,Fisioterapia,Vespertino,Asistió,RESP-FIS-4,2025-05-08,2025-05-30,22
+SOL-00251,Psicología,Matutino,Asistió,RESP-PSI-1,2025-05-09,2025-06-03,25
+SOL-00252,Psicología,Matutino,No asistió,RESP-PSI-3,2025-05-09,2025-06-02,24
+SOL-00253,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-05-12,2025-05-28,16
+SOL-00254,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-05-12,2025-05-19,7
+SOL-00255,Nutrición,Matutino,No asistió,RESP-NUT-1,2025-05-12,2025-05-21,9
+SOL-00256,Psicología,Vespertino,Asistió,RESP-PSI-3,2025-05-13,2025-05-29,16
+SOL-00257,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-05-13,2025-06-16,34
+SOL-00258,Nutrición,Vespertino,No asistió,RESP-NUT-2,2025-05-13,2025-05-26,13
+SOL-00259,Nutrición,Matutino,No asistió,RESP-NUT-1,2025-05-13,2025-05-21,8
+SOL-00260,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-05-13,2025-05-28,15
+SOL-00261,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-05-13,2025-05-21,8
+SOL-00262,Psicología,Matutino,Asistió,RESP-PSI-1,2025-05-14,2025-05-22,8
+SOL-00263,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-05-14,2025-05-22,8
+SOL-00264,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-05-14,2025-05-22,8
+SOL-00265,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-05-14,2025-06-09,26
+SOL-00266,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-05-14,2025-05-26,12
+SOL-00267,Nutrición,Matutino,Asistió,RESP-NUT-3,2025-05-15,2025-05-22,7
+SOL-00268,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-05-15,2025-05-20,5
+SOL-00269,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-05-15,2025-05-22,7
+SOL-00270,Nutrición,Matutino,Asistió,RESP-NUT-3,2025-05-15,2025-05-22,7
+SOL-00271,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-05-15,2025-05-23,8
+SOL-00272,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-05-15,2025-05-22,7
+SOL-00273,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-05-15,2025-05-26,11
+SOL-00274,Fisioterapia,Vespertino,Asistió,RESP-FIS-3,2025-05-15,2025-05-26,11
+SOL-00275,Psicología,Matutino,Asistió,RESP-PSI-2,2025-05-16,2025-06-09,24
+SOL-00276,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-05-16,2025-06-09,24
+SOL-00277,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-05-19,2025-05-23,4
+SOL-00278,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-05-19,2025-06-03,15
+SOL-00279,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-05-19,2025-06-09,21
+SOL-00280,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-05-19,2025-06-09,21
+SOL-00281,Nutrición,Matutino,No asistió,RESP-NUT-1,2025-05-19,2025-05-26,7
+SOL-00282,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-05-20,2025-05-27,7
+SOL-00283,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-05-20,2025-06-02,13
+SOL-00284,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-05-20,2025-05-26,6
+SOL-00285,Fisioterapia,Vespertino,Asistió,RESP-FIS-3,2025-05-21,2025-06-02,12
+SOL-00286,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-05-21,2025-06-02,12
+SOL-00287,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-05-21,2025-06-03,13
+SOL-00288,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-05-21,2025-06-02,12
+SOL-00289,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-05-22,2025-06-05,14
+SOL-00290,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-05-23,2025-05-30,7
+SOL-00291,Psicología,Matutino,Asistió,RESP-PSI-1,2025-05-23,2025-06-09,17
+SOL-00292,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-05-26,2025-06-02,7
+SOL-00293,Psicología,Vespertino,No asistió,RESP-PSI-2,2025-05-26,2025-07-22,57
+SOL-00294,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-05-27,2025-06-09,13
+SOL-00295,Psicología,Matutino,Asistió,RESP-PSI-1,2025-05-27,2025-06-12,16
+SOL-00296,Psicología,Matutino,Asistió,RESP-PSI-1,2025-05-27,2025-06-23,27
+SOL-00297,Psicología,Matutino,Asistió,RESP-PSI-1,2025-05-27,2025-06-12,16
+SOL-00298,Psicología,Matutino,Asistió,RESP-PSI-1,2025-05-28,2025-06-09,12
+SOL-00299,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-05-28,2025-07-02,35
+SOL-00300,Psicología,Matutino,Asistió,RESP-PSI-2,2025-05-29,2025-06-30,32
+SOL-00301,Psicología,Matutino,No asistió,RESP-PSI-2,2025-05-29,2025-06-30,32
+SOL-00302,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-05-29,2025-06-05,7
+SOL-00303,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-05-29,2025-06-13,15
+SOL-00304,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-05-29,2025-06-16,18
+SOL-00305,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-05-29,2025-06-26,28
+SOL-00306,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-05-30,2025-06-13,14
+SOL-00307,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-05-30,2025-06-09,10
+SOL-00308,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-05-30,2025-06-24,25
+SOL-00309,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-06-02,2025-06-12,10
+SOL-00310,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-06-02,2025-06-09,7
+SOL-00311,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-06-02,2025-06-20,18
+SOL-00312,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-06-03,2025-06-23,20
+SOL-00313,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-06-03,2025-06-13,10
+SOL-00314,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-06-03,2025-06-23,20
+SOL-00315,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-06-04,2025-06-16,12
+SOL-00316,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-06-04,2025-06-09,5
+SOL-00317,Fisioterapia,Vespertino,No asistió,RESP-FIS-1,2025-06-04,2025-06-17,13
+SOL-00318,Psicología,Matutino,Asistió,RESP-PSI-3,2025-06-05,2025-07-04,29
+SOL-00319,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-06-05,2025-06-12,7
+SOL-00320,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-06-05,2025-06-24,19
+SOL-00321,Psicología,Matutino,Asistió,RESP-PSI-1,2025-06-06,2025-06-17,11
+SOL-00322,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-06-06,2025-07-02,26
+SOL-00323,Nutrición,Matutino,Asistió,RESP-NUT-3,2025-06-06,2025-06-16,10
+SOL-00324,Fisioterapia,Vespertino,Asistió,RESP-FIS-3,2025-06-06,2025-06-27,21
+SOL-00325,Psicología,Matutino,Asistió,RESP-PSI-1,2025-06-06,2025-07-07,31
+SOL-00326,Psicología,Vespertino,Asistió,RESP-PSI-3,2025-06-06,2025-07-07,31
+SOL-00327,Psicología,Matutino,Asistió,RESP-PSI-2,2025-06-10,2025-06-30,20
+SOL-00328,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2025-06-10,2025-06-25,15
+SOL-00329,Psicología,Matutino,No asistió,RESP-PSI-3,2025-06-10,2025-06-30,20
+SOL-00330,Nutrición,Matutino,Asistió,RESP-NUT-3,2025-06-10,2025-06-30,20
+SOL-00331,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-06-10,2025-07-09,29
+SOL-00332,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-06-11,2025-06-17,6
+SOL-00333,Psicología,Matutino,Asistió,RESP-PSI-1,2025-06-11,2025-07-07,26
+SOL-00334,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-06-12,2025-06-30,18
+SOL-00335,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-06-13,2025-06-27,14
+SOL-00336,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-06-13,2025-07-02,19
+SOL-00337,Nutrición,Matutino,No asistió,RESP-NUT-1,2025-06-16,2025-06-24,8
+SOL-00338,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-06-16,2025-07-21,35
+SOL-00339,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-06-16,2025-06-25,9
+SOL-00340,Psicología,Matutino,Asistió,RESP-PSI-2,2025-06-16,2025-07-08,22
+SOL-00341,Nutrición,Matutino,Asistió,RESP-NUT-3,2025-06-16,2025-06-23,7
+SOL-00342,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-06-17,2025-07-11,24
+SOL-00343,Psicología,Matutino,Asistió,RESP-PSI-3,2025-06-17,2025-07-04,17
+SOL-00344,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2025-06-17,2025-07-01,14
+SOL-00345,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-06-17,2025-07-28,41
+SOL-00346,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-06-17,2025-07-10,23
+SOL-00347,Psicología,Matutino,No asistió,RESP-PSI-1,2025-06-17,2025-07-03,16
+SOL-00348,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-06-18,2025-06-24,6
+SOL-00349,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-06-18,2025-07-09,21
+SOL-00350,Nutrición,Matutino,No asistió,RESP-NUT-1,2025-06-18,2025-06-27,9
+SOL-00351,Psicología,Vespertino,Asistió,RESP-PSI-3,2025-06-18,2025-07-17,29
+SOL-00352,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-06-18,2025-06-25,7
+SOL-00353,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-06-18,2025-07-07,19
+SOL-00354,Fisioterapia,Matutino,No asistió,RESP-FIS-3,2025-06-19,2025-06-30,11
+SOL-00355,Fisioterapia,Vespertino,Asistió,RESP-FIS-4,2025-06-20,2025-07-07,17
+SOL-00356,Fisioterapia,Matutino,Asistió,RESP-FIS-4,2025-06-20,2025-07-10,20
+SOL-00357,Psicología,Matutino,No asistió,RESP-PSI-3,2025-06-20,2025-07-21,31
+SOL-00358,Psicología,Matutino,Asistió,RESP-PSI-2,2025-06-20,2025-07-07,17
+SOL-00359,Fisioterapia,Vespertino,No asistió,RESP-FIS-1,2025-06-20,2025-07-02,12
+SOL-00360,Fisioterapia,Matutino,No asistió,RESP-FIS-1,2025-06-23,2025-07-08,15
+SOL-00361,Psicología,Vespertino,No asistió,RESP-PSI-3,2025-06-23,2025-08-06,44
+SOL-00362,Nutrición,Matutino,Asistió,RESP-NUT-3,2025-06-23,2025-06-27,4
+SOL-00363,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-06-23,2025-07-02,9
+SOL-00364,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-06-23,2025-06-27,4
+SOL-00365,Psicología,Matutino,Asistió,RESP-PSI-3,2025-06-23,2025-07-10,17
+SOL-00366,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-06-24,2025-07-07,13
+SOL-00367,Psicología,Matutino,No asistió,RESP-PSI-3,2025-06-24,2025-07-14,20
+SOL-00368,Psicología,Matutino,Asistió,RESP-PSI-3,2025-06-25,2025-07-14,19
+SOL-00369,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-06-25,2025-07-02,7
+SOL-00370,Psicología,Matutino,Asistió,RESP-PSI-1,2025-06-25,2025-07-14,19
+SOL-00371,Psicología,Matutino,Asistió,RESP-PSI-2,2025-06-25,2025-07-08,13
+SOL-00372,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-06-25,2025-07-07,12
+SOL-00373,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-06-26,2025-07-14,18
+SOL-00374,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-06-26,2025-07-07,11
+SOL-00375,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-06-26,2025-07-01,5
+SOL-00376,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-06-27,2025-07-07,10
+SOL-00377,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-06-27,2025-07-28,31
+SOL-00378,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-06-27,2025-07-08,11
+SOL-00379,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2025-06-27,2025-07-14,17
+SOL-00380,Psicología,Matutino,No asistió,RESP-PSI-2,2025-06-30,2025-07-21,21
+SOL-00381,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-06-30,2025-07-28,28
+SOL-00382,Psicología,Matutino,No asistió,RESP-PSI-1,2025-06-30,2025-08-11,42
+SOL-00383,Psicología,Matutino,Asistió,RESP-PSI-2,2025-06-30,2025-07-14,14
+SOL-00384,Fisioterapia,Vespertino,Asistió,RESP-FIS-4,2025-06-30,2025-08-08,39
+SOL-00385,Fisioterapia,Vespertino,No asistió,RESP-FIS-1,2025-06-30,2025-07-14,14
+SOL-00386,Psicología,Matutino,Asistió,RESP-PSI-3,2025-06-30,2025-07-30,30
+SOL-00387,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-07-01,2025-08-04,34
+SOL-00388,Psicología,Matutino,Asistió,RESP-PSI-3,2025-07-01,2025-07-16,15
+SOL-00389,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-07-03,2025-07-14,11
+SOL-00390,Psicología,Matutino,Asistió,RESP-PSI-1,2025-07-03,2025-07-23,20
+SOL-00391,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-07-07,2025-08-05,29
+SOL-00392,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-07-07,2025-07-16,9
+SOL-00393,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-07-07,2025-07-28,21
+SOL-00394,Psicología,Matutino,No asistió,RESP-PSI-1,2025-07-08,2025-07-30,22
+SOL-00395,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-07-08,2025-07-16,8
+SOL-00396,Fisioterapia,Matutino,No asistió,RESP-FIS-3,2025-07-08,2025-07-29,21
+SOL-00397,Psicología,Matutino,Asistió,RESP-PSI-2,2025-07-08,2025-08-04,27
+SOL-00398,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-07-09,2025-07-21,12
+SOL-00399,Fisioterapia,Vespertino,Asistió,RESP-FIS-3,2025-07-10,2025-07-23,13
+SOL-00400,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-07-10,2025-07-21,11
+SOL-00401,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-07-10,2025-07-16,6
+SOL-00402,Psicología,Matutino,No asistió,RESP-PSI-2,2025-07-10,2025-07-28,18
+SOL-00403,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-07-11,2025-08-12,32
+SOL-00404,Nutrición,Matutino,Asistió,RESP-NUT-3,2025-07-11,2025-07-21,10
+SOL-00405,Psicología,Matutino,Asistió,RESP-PSI-2,2025-07-11,2025-07-31,20
+SOL-00406,Psicología,Matutino,Asistió,RESP-PSI-1,2025-07-14,2025-08-18,35
+SOL-00407,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-07-14,2025-07-28,14
+SOL-00408,Psicología,Matutino,Asistió,RESP-PSI-1,2025-07-14,2025-08-06,23
+SOL-00409,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-07-14,2025-07-21,7
+SOL-00410,Psicología,Vespertino,Asistió,RESP-PSI-3,2025-07-14,2025-08-25,42
+SOL-00411,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-07-15,2025-08-08,24
+SOL-00412,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-07-15,2025-08-11,27
+SOL-00413,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-07-15,2025-07-22,7
+SOL-00414,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-07-16,2025-08-04,19
+SOL-00415,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-07-16,2025-07-21,5
+SOL-00416,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-07-16,2025-07-28,12
+SOL-00417,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-07-17,2025-07-22,5
+SOL-00418,Psicología,Matutino,No asistió,RESP-PSI-3,2025-07-18,2025-09-17,61
+SOL-00419,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-07-18,2025-07-24,6
+SOL-00420,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-07-18,2025-08-04,17
+SOL-00421,Psicología,Vespertino,No asistió,RESP-PSI-1,2025-07-18,2025-08-18,31
+SOL-00422,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-07-21,2025-08-04,14
+SOL-00423,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-07-21,2025-07-28,7
+SOL-00424,Nutrición,Matutino,No asistió,RESP-NUT-1,2025-07-21,2025-07-30,9
+SOL-00425,Psicología,Matutino,No asistió,RESP-PSI-1,2025-07-21,2025-08-01,11
+SOL-00426,Psicología,Matutino,Asistió,RESP-PSI-2,2025-07-22,2025-08-08,17
+SOL-00427,Nutrición,Matutino,Asistió,RESP-NUT-3,2025-07-23,2025-07-28,5
+SOL-00428,Psicología,Matutino,Asistió,RESP-PSI-2,2025-07-23,2025-08-04,12
+SOL-00429,Nutrición,Vespertino,No asistió,RESP-NUT-3,2025-07-23,2025-07-31,8
+SOL-00430,Psicología,Matutino,No asistió,RESP-PSI-2,2025-07-24,2025-08-04,11
+SOL-00431,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-07-24,2025-08-08,15
+SOL-00432,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-07-24,2025-08-13,20
+SOL-00433,Psicología,Matutino,Asistió,RESP-PSI-2,2025-07-24,2025-08-11,18
+SOL-00434,Psicología,Matutino,Asistió,RESP-PSI-3,2025-07-25,2025-08-18,24
+SOL-00435,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-07-25,2025-08-04,10
+SOL-00436,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-07-25,2025-08-05,11
+SOL-00437,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-07-30,2025-08-08,9
+SOL-00438,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-07-30,2025-08-20,21
+SOL-00439,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-07-30,2025-08-25,26
+SOL-00440,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-07-30,2025-08-26,27
+SOL-00441,Psicología,Matutino,Asistió,RESP-PSI-1,2025-07-31,2025-08-25,25
+SOL-00442,Nutrición,Matutino,Asistió,RESP-NUT-3,2025-07-31,2025-08-07,7
+SOL-00443,Psicología,Matutino,No asistió,RESP-PSI-1,2025-07-31,2025-08-18,18
+SOL-00444,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-07-31,2025-08-06,6
+SOL-00445,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-08-01,2025-08-07,6
+SOL-00446,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-08-01,2025-09-04,34
+SOL-00447,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-08-01,2025-08-29,28
+SOL-00448,Psicología,Matutino,Asistió,RESP-PSI-2,2025-08-01,2025-08-21,20
+SOL-00449,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-08-04,2025-08-12,8
+SOL-00450,Psicología,Matutino,Asistió,RESP-PSI-1,2025-08-04,2025-08-20,16
+SOL-00451,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-08-04,2025-08-18,14
+SOL-00452,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-08-05,2025-09-04,30
+SOL-00453,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-08-06,2025-08-27,21
+SOL-00454,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-08-06,2025-08-19,13
+SOL-00455,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-08-06,2025-08-13,7
+SOL-00456,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-08-06,2025-08-11,5
+SOL-00457,Psicología,Matutino,Asistió,RESP-PSI-3,2025-08-07,2025-09-12,36
+SOL-00458,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-08-07,2025-08-21,14
+SOL-00459,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-08-07,2025-09-01,25
+SOL-00460,Psicología,Matutino,Asistió,RESP-PSI-1,2025-08-07,2025-09-02,26
+SOL-00461,Fisioterapia,Vespertino,No asistió,RESP-FIS-1,2025-08-08,2025-09-08,31
+SOL-00462,Nutrición,Matutino,No asistió,RESP-NUT-2,2025-08-11,2025-08-19,8
+SOL-00463,Psicología,Matutino,No asistió,RESP-PSI-1,2025-08-12,2025-08-29,17
+SOL-00464,Nutrición,Matutino,Asistió,RESP-NUT-3,2025-08-12,2025-08-22,10
+SOL-00465,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2025-08-12,2025-08-28,16
+SOL-00466,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-08-13,2025-10-08,56
+SOL-00467,Psicología,Matutino,Asistió,RESP-PSI-3,2025-08-14,2025-09-08,25
+SOL-00468,Psicología,Matutino,Asistió,RESP-PSI-1,2025-08-14,2025-08-26,12
+SOL-00469,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-08-15,2025-08-26,11
+SOL-00470,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-08-15,2025-09-17,33
+SOL-00471,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2025-08-15,2025-09-18,34
+SOL-00472,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-08-15,2025-09-16,32
+SOL-00473,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-08-15,2025-08-21,6
+SOL-00474,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-08-15,2025-08-27,12
+SOL-00475,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-08-18,2025-08-25,7
+SOL-00476,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-08-18,2025-08-27,9
+SOL-00477,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-08-19,2025-09-01,13
+SOL-00478,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-08-19,2025-09-11,23
+SOL-00479,Psicología,Matutino,Asistió,RESP-PSI-1,2025-08-20,2025-09-09,20
+SOL-00480,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-08-20,2025-09-12,23
+SOL-00481,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-08-20,2025-09-11,22
+SOL-00482,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-08-20,2025-08-29,9
+SOL-00483,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-08-21,2025-09-02,12
+SOL-00484,Nutrición,Matutino,Asistió,RESP-NUT-3,2025-08-21,2025-08-29,8
+SOL-00485,Nutrición,Vespertino,No asistió,RESP-NUT-1,2025-08-22,2025-08-29,7
+SOL-00486,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-08-22,2025-09-15,24
+SOL-00487,Fisioterapia,Vespertino,Asistió,RESP-FIS-3,2025-08-25,2025-09-23,29
+SOL-00488,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-08-25,2025-09-08,14
+SOL-00489,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2025-08-25,2025-09-09,15
+SOL-00490,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-08-27,2025-09-02,6
+SOL-00491,Psicología,Matutino,Asistió,RESP-PSI-2,2025-08-27,2025-09-10,14
+SOL-00492,Psicología,Vespertino,No asistió,RESP-PSI-3,2025-08-27,2025-10-14,48
+SOL-00493,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-08-27,2025-09-22,26
+SOL-00494,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-08-27,2025-09-03,7
+SOL-00495,Psicología,Matutino,Asistió,RESP-PSI-1,2025-08-28,2025-10-13,46
+SOL-00496,Fisioterapia,Vespertino,No asistió,RESP-FIS-2,2025-08-28,2025-09-29,32
+SOL-00497,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-08-28,2025-09-16,19
+SOL-00498,Psicología,Vespertino,No asistió,RESP-PSI-2,2025-08-29,2025-09-24,26
+SOL-00499,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-09-01,2025-09-15,14
+SOL-00500,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-09-02,2025-09-19,17
+SOL-00501,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-09-02,2025-10-14,42
+SOL-00502,Psicología,Vespertino,No asistió,RESP-PSI-1,2025-09-02,2025-09-30,28
+SOL-00503,Psicología,Matutino,Asistió,RESP-PSI-1,2025-09-03,2025-09-30,27
+SOL-00504,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-09-03,2025-09-24,21
+SOL-00505,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-09-03,2025-09-15,12
+SOL-00506,Psicología,Matutino,Asistió,RESP-PSI-1,2025-09-04,2025-10-01,27
+SOL-00507,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-09-04,2025-09-11,7
+SOL-00508,Psicología,Matutino,Asistió,RESP-PSI-2,2025-09-05,2025-09-15,10
+SOL-00509,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-09-05,2025-09-12,7
+SOL-00510,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-09-08,2025-09-15,7
+SOL-00511,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-09-08,2025-09-16,8
+SOL-00512,Psicología,Matutino,No asistió,RESP-PSI-2,2025-09-08,2025-09-30,22
+SOL-00513,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-09-08,2025-09-17,9
+SOL-00514,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-09-08,2025-09-24,16
+SOL-00515,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-09-09,2025-09-15,6
+SOL-00516,Nutrición,Matutino,No asistió,RESP-NUT-2,2025-09-09,2025-09-16,7
+SOL-00517,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-09-10,2025-09-18,8
+SOL-00518,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-09-10,2025-09-29,19
+SOL-00519,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-09-11,2025-09-18,7
+SOL-00520,Psicología,Matutino,Asistió,RESP-PSI-3,2025-09-11,2025-09-23,12
+SOL-00521,Psicología,Matutino,Asistió,RESP-PSI-1,2025-09-11,2025-10-15,34
+SOL-00522,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-09-11,2025-09-22,11
+SOL-00523,Nutrición,Vespertino,No asistió,RESP-NUT-3,2025-09-11,2025-09-29,18
+SOL-00524,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-09-12,2025-10-06,24
+SOL-00525,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-09-12,2025-09-24,12
+SOL-00526,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-09-15,2025-09-29,14
+SOL-00527,Psicología,Matutino,No asistió,RESP-PSI-1,2025-09-15,2025-10-06,21
+SOL-00528,Psicología,Matutino,No asistió,RESP-PSI-3,2025-09-15,2025-10-02,17
+SOL-00529,Psicología,Matutino,Asistió,RESP-PSI-2,2025-09-15,2025-10-07,22
+SOL-00530,Nutrición,Matutino,No asistió,RESP-NUT-1,2025-09-15,2025-09-23,8
+SOL-00531,Psicología,Matutino,Asistió,RESP-PSI-1,2025-09-15,2025-10-01,16
+SOL-00532,Psicología,Matutino,No asistió,RESP-PSI-1,2025-09-16,2025-10-06,20
+SOL-00533,Fisioterapia,Vespertino,No asistió,RESP-FIS-2,2025-09-16,2025-09-29,13
+SOL-00534,Psicología,Vespertino,No asistió,RESP-PSI-2,2025-09-16,2025-11-10,55
+SOL-00535,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-09-16,2025-09-23,7
+SOL-00536,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-09-17,2025-09-29,12
+SOL-00537,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2025-09-17,2025-10-02,15
+SOL-00538,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-09-17,2025-09-26,9
+SOL-00539,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-09-18,2025-09-23,5
+SOL-00540,Psicología,Matutino,Asistió,RESP-PSI-2,2025-09-19,2025-10-07,18
+SOL-00541,Psicología,Vespertino,No asistió,RESP-PSI-2,2025-09-22,2025-10-20,28
+SOL-00542,Fisioterapia,Matutino,Asistió,RESP-FIS-4,2025-09-22,2025-10-16,24
+SOL-00543,Psicología,Matutino,Asistió,RESP-PSI-1,2025-09-23,2025-10-16,23
+SOL-00544,Psicología,Matutino,Asistió,RESP-PSI-3,2025-09-23,2025-10-27,34
+SOL-00545,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-09-23,2025-10-02,9
+SOL-00546,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-09-24,2025-10-20,26
+SOL-00547,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-09-24,2025-10-08,14
+SOL-00548,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-09-24,2025-10-13,19
+SOL-00549,Psicología,Matutino,Asistió,RESP-PSI-2,2025-09-24,2025-10-13,19
+SOL-00550,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-09-24,2025-10-06,12
+SOL-00551,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-09-25,2025-10-06,11
+SOL-00552,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-09-26,2025-10-13,17
+SOL-00553,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-09-26,2025-10-06,10
+SOL-00554,Psicología,Matutino,Asistió,RESP-PSI-2,2025-09-26,2025-10-15,19
+SOL-00555,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-09-26,2025-10-07,11
+SOL-00556,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-09-26,2025-10-06,10
+SOL-00557,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-09-29,2025-10-15,16
+SOL-00558,Fisioterapia,Matutino,No asistió,RESP-FIS-2,2025-09-29,2025-10-07,8
+SOL-00559,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2025-09-30,2025-10-15,15
+SOL-00560,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-09-30,2025-10-14,14
+SOL-00561,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-09-30,2025-10-06,6
+SOL-00562,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-09-30,2025-10-13,13
+SOL-00563,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-10-01,2025-10-23,22
+SOL-00564,Psicología,Vespertino,No asistió,RESP-PSI-3,2025-10-02,2025-11-03,32
+SOL-00565,Psicología,Vespertino,No asistió,RESP-PSI-3,2025-10-02,2025-11-26,55
+SOL-00566,Psicología,Matutino,Asistió,RESP-PSI-2,2025-10-02,2025-10-21,19
+SOL-00567,Psicología,Matutino,Asistió,RESP-PSI-1,2025-10-02,2025-10-20,18
+SOL-00568,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-10-02,2025-10-09,7
+SOL-00569,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-10-02,2025-10-22,20
+SOL-00570,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-10-03,2025-10-14,11
+SOL-00571,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-10-03,2025-10-09,6
+SOL-00572,Psicología,Vespertino,No asistió,RESP-PSI-1,2025-10-06,2025-11-10,35
+SOL-00573,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-10-06,2025-10-24,18
+SOL-00574,Psicología,Vespertino,Asistió,RESP-PSI-3,2025-10-07,2025-10-20,13
+SOL-00575,Psicología,Matutino,Asistió,RESP-PSI-2,2025-10-07,2025-10-21,14
+SOL-00576,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-10-08,2025-11-03,26
+SOL-00577,Psicología,Vespertino,No asistió,RESP-PSI-1,2025-10-09,2025-11-06,28
+SOL-00578,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-10-09,2025-10-21,12
+SOL-00579,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-10-09,2025-11-03,25
+SOL-00580,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-10-10,2025-10-20,10
+SOL-00581,Fisioterapia,Vespertino,No asistió,RESP-FIS-2,2025-10-10,2025-10-31,21
+SOL-00582,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-10-10,2025-10-20,10
+SOL-00583,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-10-10,2025-10-15,5
+SOL-00584,Fisioterapia,Matutino,No asistió,RESP-FIS-1,2025-10-10,2025-10-27,17
+SOL-00585,Psicología,Vespertino,Asistió,RESP-PSI-3,2025-10-13,2025-11-05,23
+SOL-00586,Psicología,Vespertino,Asistió,RESP-PSI-3,2025-10-13,2025-11-12,30
+SOL-00587,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-10-14,2025-10-20,6
+SOL-00588,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-10-14,2025-10-23,9
+SOL-00589,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-10-15,2025-10-27,12
+SOL-00590,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-10-15,2025-10-23,8
+SOL-00591,Psicología,Matutino,Asistió,RESP-PSI-3,2025-10-15,2025-11-06,22
+SOL-00592,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-10-16,2025-10-30,14
+SOL-00593,Nutrición,Vespertino,No asistió,RESP-NUT-1,2025-10-16,2025-10-22,6
+SOL-00594,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-10-17,2025-10-31,14
+SOL-00595,Nutrición,Vespertino,No asistió,RESP-NUT-1,2025-10-20,2025-11-03,14
+SOL-00596,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-10-20,2025-10-28,8
+SOL-00597,Psicología,Matutino,No asistió,RESP-PSI-1,2025-10-20,2025-11-04,15
+SOL-00598,Psicología,Matutino,Asistió,RESP-PSI-2,2025-10-20,2025-11-07,18
+SOL-00599,Psicología,Vespertino,Asistió,RESP-PSI-3,2025-10-21,2025-11-17,27
+SOL-00600,Psicología,Matutino,Asistió,RESP-PSI-1,2025-10-21,2025-11-10,20
+SOL-00601,Fisioterapia,Vespertino,Asistió,RESP-FIS-3,2025-10-21,2025-11-10,20
+SOL-00602,Psicología,Matutino,No asistió,RESP-PSI-1,2025-10-23,2025-11-17,25
+SOL-00603,Psicología,Vespertino,No asistió,RESP-PSI-3,2025-10-23,2025-11-25,33
+SOL-00604,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-10-24,2025-12-03,40
+SOL-00605,Psicología,Matutino,Asistió,RESP-PSI-2,2025-10-27,2025-11-26,30
+SOL-00606,Psicología,Matutino,Asistió,RESP-PSI-2,2025-10-27,2025-11-11,15
+SOL-00607,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-10-27,2025-11-14,18
+SOL-00608,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-10-27,2025-11-03,7
+SOL-00609,Psicología,Matutino,Asistió,RESP-PSI-1,2025-10-28,2025-11-17,20
+SOL-00610,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-10-28,2025-11-06,9
+SOL-00611,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-10-28,2025-11-10,13
+SOL-00612,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-10-28,2025-11-17,20
+SOL-00613,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-10-28,2025-11-17,20
+SOL-00614,Psicología,Matutino,Asistió,RESP-PSI-3,2025-10-29,2025-11-17,19
+SOL-00615,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-10-29,2025-11-10,12
+SOL-00616,Psicología,Matutino,Asistió,RESP-PSI-1,2025-10-29,2025-11-21,23
+SOL-00617,Psicología,Matutino,Asistió,RESP-PSI-2,2025-10-30,2025-12-19,50
+SOL-00618,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-10-30,2025-11-10,11
+SOL-00619,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-10-30,2025-11-06,7
+SOL-00620,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-10-30,2025-11-06,7
+SOL-00621,Psicología,Matutino,Asistió,RESP-PSI-2,2025-10-31,2025-11-24,24
+SOL-00622,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-10-31,2025-11-17,17
+SOL-00623,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-11-03,2025-12-23,50
+SOL-00624,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-11-03,2025-11-13,10
+SOL-00625,Psicología,Matutino,Asistió,RESP-PSI-1,2025-11-03,2025-12-01,28
+SOL-00626,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-11-03,2025-11-20,17
+SOL-00627,Psicología,Matutino,Asistió,RESP-PSI-2,2025-11-04,2025-11-17,13
+SOL-00628,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-11-04,2025-11-13,9
+SOL-00629,Fisioterapia,Matutino,No asistió,RESP-FIS-1,2025-11-04,2025-11-26,22
+SOL-00630,Psicología,Matutino,Asistió,RESP-PSI-1,2025-11-05,2025-11-21,16
+SOL-00631,Psicología,Matutino,Asistió,RESP-PSI-1,2025-11-05,2025-11-26,21
+SOL-00632,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-11-06,2025-11-19,13
+SOL-00633,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-11-06,2025-11-11,5
+SOL-00634,Fisioterapia,Vespertino,Asistió,RESP-FIS-4,2025-11-06,2025-12-01,25
+SOL-00635,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-11-07,2025-11-14,7
+SOL-00636,Nutrición,Matutino,Asistió,RESP-NUT-3,2025-11-07,2025-11-12,5
+SOL-00637,Psicología,Matutino,Asistió,RESP-PSI-3,2025-11-07,2025-12-01,24
+SOL-00638,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-11-10,2025-12-01,21
+SOL-00639,Psicología,Matutino,Asistió,RESP-PSI-1,2025-11-10,2025-11-28,18
+SOL-00640,Psicología,Vespertino,Asistió,RESP-PSI-3,2025-11-10,2025-12-11,31
+SOL-00641,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-11-10,2025-11-26,16
+SOL-00642,Psicología,Matutino,Asistió,RESP-PSI-1,2025-11-11,2025-11-26,15
+SOL-00643,Nutrición,Matutino,No asistió,RESP-NUT-1,2025-11-11,2025-11-18,7
+SOL-00644,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-11-12,2025-11-24,12
+SOL-00645,Psicología,Matutino,No asistió,RESP-PSI-1,2025-11-12,2025-12-15,33
+SOL-00646,Psicología,Matutino,Asistió,RESP-PSI-1,2025-11-13,2025-12-01,18
+SOL-00647,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-11-17,2025-11-27,10
+SOL-00648,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-11-17,2025-12-01,14
+SOL-00649,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-11-18,2026-01-05,48
+SOL-00650,Nutrición,Vespertino,No asistió,RESP-NUT-1,2025-11-19,2025-11-24,5
+SOL-00651,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-11-19,2025-12-11,22
+SOL-00652,Psicología,Matutino,No asistió,RESP-PSI-2,2025-11-19,2025-12-08,19
+SOL-00653,Psicología,Matutino,No asistió,RESP-PSI-1,2025-11-20,2026-01-01,42
+SOL-00654,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-11-25,2025-12-04,9
+SOL-00655,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-11-25,2025-12-12,17
+SOL-00656,Nutrición,Matutino,Asistió,RESP-NUT-3,2025-11-27,2025-12-03,6
+SOL-00657,Psicología,Matutino,No asistió,RESP-PSI-1,2025-11-27,2025-12-25,28
+SOL-00658,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-11-28,2025-12-10,12
+SOL-00659,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-11-28,2025-12-12,14
+SOL-00660,Fisioterapia,Matutino,Asistió,RESP-FIS-4,2025-12-01,2025-12-15,14
+SOL-00661,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-12-01,2025-12-09,8
+SOL-00662,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-12-01,2025-12-22,21
+SOL-00663,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-12-02,2025-12-08,6
+SOL-00664,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-12-02,2025-12-08,6
+SOL-00665,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-12-02,2025-12-09,7
+SOL-00666,Psicología,Vespertino,No asistió,RESP-PSI-1,2025-12-02,2026-01-02,31
+SOL-00667,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-12-03,2026-01-08,36
+SOL-00668,Psicología,Matutino,Asistió,RESP-PSI-2,2025-12-04,2025-12-29,25
+SOL-00669,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-12-05,2025-12-12,7
+SOL-00670,Fisioterapia,Vespertino,No asistió,RESP-FIS-1,2025-12-05,2025-12-23,18
+SOL-00671,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-12-05,2025-12-10,5
+SOL-00672,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2025-12-09,2025-12-22,13
+SOL-00673,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-12-09,2025-12-24,15
+SOL-00674,Psicología,Matutino,Asistió,RESP-PSI-1,2025-12-10,2025-12-22,12
+SOL-00675,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2025-12-11,2025-12-26,15
+SOL-00676,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-12-12,2025-12-29,17
+SOL-00677,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-12-12,2026-01-07,26
+SOL-00678,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2025-12-12,2025-12-26,14
+SOL-00679,Nutrición,Vespertino,Asistió,RESP-NUT-3,2025-12-15,2025-12-22,7
+SOL-00680,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-12-15,2025-12-29,14
+SOL-00681,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-12-16,2025-12-23,7
+SOL-00682,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-12-17,2025-12-25,8
+SOL-00683,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-12-17,2025-12-22,5
+SOL-00684,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-12-17,2025-12-31,14
+SOL-00685,Psicología,Matutino,Asistió,RESP-PSI-3,2025-12-17,2026-01-09,23
+SOL-00686,Nutrición,Matutino,Asistió,RESP-NUT-2,2025-12-18,2025-12-23,5
+SOL-00687,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-12-18,2025-12-30,12
+SOL-00688,Psicología,Matutino,Asistió,RESP-PSI-1,2025-12-18,2026-01-01,14
+SOL-00689,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-12-19,2026-01-05,17
+SOL-00690,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2025-12-19,2025-12-29,10
+SOL-00691,Nutrición,Vespertino,No asistió,RESP-NUT-2,2025-12-19,2025-12-30,11
+SOL-00692,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-12-19,2026-01-19,31
+SOL-00693,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-12-19,2025-12-26,7
+SOL-00694,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-12-22,2026-01-05,14
+SOL-00695,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-12-22,2026-01-12,21
+SOL-00696,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2025-12-23,2026-01-26,34
+SOL-00697,Psicología,Matutino,Asistió,RESP-PSI-2,2025-12-23,2026-01-08,16
+SOL-00698,Fisioterapia,Vespertino,No asistió,RESP-FIS-1,2025-12-23,2026-01-07,15
+SOL-00699,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-12-23,2026-01-12,20
+SOL-00700,Nutrición,Vespertino,Asistió,RESP-NUT-2,2025-12-23,2025-12-31,8
+SOL-00701,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-12-25,2026-01-05,11
+SOL-00702,Nutrición,Vespertino,Asistió,RESP-NUT-1,2025-12-26,2026-01-02,7
+SOL-00703,Nutrición,Matutino,No asistió,RESP-NUT-1,2025-12-26,2026-01-06,11
+SOL-00704,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-12-26,2026-01-19,24
+SOL-00705,Nutrición,Matutino,Asistió,RESP-NUT-1,2025-12-26,2026-01-02,7
+SOL-00706,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-12-29,2026-01-08,10
+SOL-00707,Psicología,Matutino,Asistió,RESP-PSI-3,2025-12-29,2026-01-19,21
+SOL-00708,Psicología,Matutino,Asistió,RESP-PSI-1,2025-12-29,2026-01-15,17
+SOL-00709,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2025-12-30,2026-01-12,13
+SOL-00710,Fisioterapia,Matutino,No asistió,RESP-FIS-1,2025-12-30,2026-01-08,9
+SOL-00711,Psicología,Vespertino,Asistió,RESP-PSI-1,2025-12-30,2026-02-20,52
+SOL-00712,Psicología,Matutino,Asistió,RESP-PSI-1,2025-12-31,2026-01-16,16
+SOL-00713,Psicología,Vespertino,Asistió,RESP-PSI-2,2025-12-31,2026-01-12,12
+SOL-00714,Psicología,Vespertino,No asistió,RESP-PSI-2,2025-12-31,2026-01-16,16
+SOL-00715,Psicología,Matutino,Asistió,RESP-PSI-1,2025-12-31,2026-01-19,19
+SOL-00716,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-01-01,2026-01-13,12
+SOL-00717,Fisioterapia,Matutino,Asistió,RESP-FIS-4,2026-01-02,2026-01-23,21
+SOL-00718,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-01-02,2026-01-15,13
+SOL-00719,Psicología,Vespertino,No asistió,RESP-PSI-3,2026-01-02,2026-01-26,24
+SOL-00720,Psicología,Vespertino,Asistió,RESP-PSI-2,2026-01-05,2026-02-09,35
+SOL-00721,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2026-01-05,2026-01-19,14
+SOL-00722,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2026-01-06,2026-01-20,14
+SOL-00723,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-01-06,2026-01-13,7
+SOL-00724,Psicología,Vespertino,Asistió,RESP-PSI-3,2026-01-06,2026-01-26,20
+SOL-00725,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-01-06,2026-01-19,13
+SOL-00726,Nutrición,Matutino,Asistió,RESP-NUT-2,2026-01-06,2026-01-19,13
+SOL-00727,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-01-07,2026-01-19,12
+SOL-00728,Nutrición,Vespertino,Asistió,RESP-NUT-3,2026-01-07,2026-01-19,12
+SOL-00729,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2026-01-07,2026-01-30,23
+SOL-00730,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2026-01-07,2026-01-16,9
+SOL-00731,Nutrición,Vespertino,No asistió,RESP-NUT-3,2026-01-08,2026-01-22,14
+SOL-00732,Nutrición,Matutino,Asistió,RESP-NUT-2,2026-01-08,2026-01-19,11
+SOL-00733,Nutrición,Vespertino,No asistió,RESP-NUT-3,2026-01-09,2026-01-22,13
+SOL-00734,Fisioterapia,Matutino,No asistió,RESP-FIS-2,2026-01-09,2026-01-29,20
+SOL-00735,Nutrición,Vespertino,Asistió,RESP-NUT-3,2026-01-12,2026-01-19,7
+SOL-00736,Psicología,Vespertino,No asistió,RESP-PSI-3,2026-01-12,2026-01-30,18
+SOL-00737,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-01-13,2026-01-21,8
+SOL-00738,Nutrición,Matutino,Asistió,RESP-NUT-2,2026-01-13,2026-01-26,13
+SOL-00739,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2026-01-13,2026-02-04,22
+SOL-00740,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2026-01-13,2026-01-26,13
+SOL-00741,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-01-14,2026-01-20,6
+SOL-00742,Nutrición,Matutino,Asistió,RESP-NUT-2,2026-01-14,2026-01-21,7
+SOL-00743,Psicología,Matutino,No asistió,RESP-PSI-3,2026-01-16,2026-02-09,24
+SOL-00744,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-01-16,2026-01-22,6
+SOL-00745,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2026-01-16,2026-01-28,12
+SOL-00746,Fisioterapia,Vespertino,No asistió,RESP-FIS-2,2026-01-16,2026-02-02,17
+SOL-00747,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-01-19,2026-01-29,10
+SOL-00748,Fisioterapia,Matutino,Asistió,RESP-FIS-4,2026-01-19,2026-02-02,14
+SOL-00749,Psicología,Matutino,Asistió,RESP-PSI-2,2026-01-19,2026-02-13,25
+SOL-00750,Psicología,Matutino,No asistió,RESP-PSI-1,2026-01-20,2026-02-27,38
+SOL-00751,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-01-20,2026-01-26,6
+SOL-00752,Nutrición,Matutino,Asistió,RESP-NUT-3,2026-01-20,2026-01-28,8
+SOL-00753,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-01-20,2026-02-03,14
+SOL-00754,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2026-01-21,2026-02-09,19
+SOL-00755,Psicología,Matutino,Asistió,RESP-PSI-1,2026-01-21,2026-02-11,21
+SOL-00756,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-01-21,2026-02-05,15
+SOL-00757,Nutrición,Matutino,No asistió,RESP-NUT-1,2026-01-22,2026-01-30,8
+SOL-00758,Psicología,Vespertino,Asistió,RESP-PSI-2,2026-01-22,2026-03-09,46
+SOL-00759,Nutrición,Vespertino,No asistió,RESP-NUT-1,2026-01-22,2026-02-03,12
+SOL-00760,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2026-01-22,2026-02-09,18
+SOL-00761,Psicología,Matutino,No asistió,RESP-PSI-1,2026-01-22,2026-02-23,32
+SOL-00762,Nutrición,Matutino,Asistió,RESP-NUT-3,2026-01-22,2026-02-02,11
+SOL-00763,Nutrición,Matutino,Asistió,RESP-NUT-2,2026-01-23,2026-02-05,13
+SOL-00764,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-01-23,2026-01-30,7
+SOL-00765,Psicología,Matutino,Asistió,RESP-PSI-2,2026-01-26,2026-02-23,28
+SOL-00766,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-01-26,2026-02-04,9
+SOL-00767,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-01-26,2026-02-09,14
+SOL-00768,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-01-26,2026-02-02,7
+SOL-00769,Nutrición,Matutino,Asistió,RESP-NUT-3,2026-01-26,2026-02-09,14
+SOL-00770,Psicología,Vespertino,Asistió,RESP-PSI-1,2026-01-26,2026-03-03,36
+SOL-00771,Nutrición,Vespertino,Asistió,RESP-NUT-2,2026-01-26,2026-02-02,7
+SOL-00772,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2026-01-26,2026-02-26,31
+SOL-00773,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2026-01-26,2026-03-11,44
+SOL-00774,Psicología,Vespertino,No asistió,RESP-PSI-3,2026-01-27,2026-03-11,43
+SOL-00775,Nutrición,Vespertino,No asistió,RESP-NUT-1,2026-01-27,2026-02-13,17
+SOL-00776,Psicología,Matutino,Asistió,RESP-PSI-1,2026-01-27,2026-02-23,27
+SOL-00777,Psicología,Vespertino,Asistió,RESP-PSI-3,2026-01-27,2026-02-13,17
+SOL-00778,Nutrición,Matutino,Asistió,RESP-NUT-2,2026-01-27,2026-02-02,6
+SOL-00779,Psicología,Matutino,Asistió,RESP-PSI-1,2026-01-27,2026-02-25,29
+SOL-00780,Psicología,Matutino,Asistió,RESP-PSI-1,2026-01-28,2026-02-18,21
+SOL-00781,Nutrición,Matutino,No asistió,RESP-NUT-1,2026-01-28,2026-02-03,6
+SOL-00782,Psicología,Vespertino,Asistió,RESP-PSI-3,2026-01-29,2026-03-02,32
+SOL-00783,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2026-01-29,2026-02-20,22
+SOL-00784,Psicología,Matutino,Asistió,RESP-PSI-3,2026-01-29,2026-02-16,18
+SOL-00785,Psicología,Matutino,Asistió,RESP-PSI-2,2026-01-29,2026-02-20,22
+SOL-00786,Fisioterapia,Vespertino,No asistió,RESP-FIS-1,2026-01-29,2026-03-04,34
+SOL-00787,Psicología,Matutino,Asistió,RESP-PSI-3,2026-01-30,2026-02-17,18
+SOL-00788,Nutrición,Vespertino,Asistió,RESP-NUT-2,2026-02-02,2026-02-13,11
+SOL-00789,Psicología,Vespertino,No asistió,RESP-PSI-1,2026-02-04,2026-02-24,20
+SOL-00790,Psicología,Matutino,No asistió,RESP-PSI-3,2026-02-04,2026-03-02,26
+SOL-00791,Nutrición,Vespertino,No asistió,RESP-NUT-2,2026-02-04,2026-02-16,12
+SOL-00792,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2026-02-05,2026-02-23,18
+SOL-00793,Nutrición,Matutino,Asistió,RESP-NUT-2,2026-02-06,2026-02-16,10
+SOL-00794,Nutrición,Vespertino,Asistió,RESP-NUT-2,2026-02-06,2026-02-11,5
+SOL-00795,Nutrición,Vespertino,Asistió,RESP-NUT-3,2026-02-06,2026-02-18,12
+SOL-00796,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-02-09,2026-02-16,7
+SOL-00797,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-02-10,2026-02-19,9
+SOL-00798,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-02-10,2026-02-18,8
+SOL-00799,Psicología,Vespertino,Asistió,RESP-PSI-1,2026-02-10,2026-03-11,29
+SOL-00800,Psicología,Vespertino,Asistió,RESP-PSI-2,2026-02-11,2026-03-10,27
+SOL-00801,Psicología,Vespertino,No asistió,RESP-PSI-1,2026-02-12,2026-03-02,18
+SOL-00802,Nutrición,Vespertino,No asistió,RESP-NUT-2,2026-02-12,2026-02-17,5
+SOL-00803,Psicología,Matutino,Asistió,RESP-PSI-1,2026-02-12,2026-03-12,28
+SOL-00804,Fisioterapia,Vespertino,No asistió,RESP-FIS-2,2026-02-12,2026-03-02,18
+SOL-00805,Nutrición,Vespertino,Asistió,RESP-NUT-2,2026-02-13,2026-02-25,12
+SOL-00806,Nutrición,Vespertino,Asistió,RESP-NUT-2,2026-02-13,2026-02-23,10
+SOL-00807,Psicología,Matutino,Asistió,RESP-PSI-2,2026-02-13,2026-02-26,13
+SOL-00808,Nutrición,Matutino,Asistió,RESP-NUT-2,2026-02-13,2026-02-23,10
+SOL-00809,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2026-02-16,2026-03-02,14
+SOL-00810,Psicología,Matutino,Asistió,RESP-PSI-2,2026-02-17,2026-03-13,24
+SOL-00811,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-02-17,2026-02-23,6
+SOL-00812,Nutrición,Matutino,Asistió,RESP-NUT-2,2026-02-17,2026-03-02,13
+SOL-00813,Psicología,Vespertino,Asistió,RESP-PSI-1,2026-02-17,2026-03-09,20
+SOL-00814,Fisioterapia,Matutino,Asistió,RESP-FIS-4,2026-02-18,2026-03-02,12
+SOL-00815,Nutrición,Vespertino,Asistió,RESP-NUT-2,2026-02-20,2026-03-02,10
+SOL-00816,Psicología,Matutino,Asistió,RESP-PSI-3,2026-02-20,2026-03-06,14
+SOL-00817,Psicología,Vespertino,Asistió,RESP-PSI-2,2026-02-23,2026-03-23,28
+SOL-00818,Fisioterapia,Matutino,No asistió,RESP-FIS-2,2026-02-24,2026-03-23,27
+SOL-00819,Psicología,Matutino,Asistió,RESP-PSI-1,2026-02-25,2026-03-16,19
+SOL-00820,Nutrición,Vespertino,No asistió,RESP-NUT-1,2026-02-25,2026-03-06,9
+SOL-00821,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-02-25,2026-03-02,5
+SOL-00822,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2026-02-26,2026-03-12,14
+SOL-00823,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-02-26,2026-03-04,6
+SOL-00824,Psicología,Vespertino,Asistió,RESP-PSI-2,2026-02-26,2026-03-16,18
+SOL-00825,Psicología,Vespertino,Asistió,RESP-PSI-1,2026-02-27,2026-04-03,35
+SOL-00826,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-02-27,2026-03-05,6
+SOL-00827,Fisioterapia,Matutino,No asistió,RESP-FIS-2,2026-02-27,2026-03-12,13
+SOL-00828,Nutrición,Matutino,Asistió,RESP-NUT-2,2026-03-02,2026-03-09,7
+SOL-00829,Psicología,Vespertino,No asistió,RESP-PSI-1,2026-03-02,2026-03-16,14
+SOL-00830,Nutrición,Matutino,Asistió,RESP-NUT-3,2026-03-02,2026-03-09,7
+SOL-00831,Psicología,Matutino,Asistió,RESP-PSI-2,2026-03-03,2026-04-01,29
+SOL-00832,Fisioterapia,Vespertino,Asistió,RESP-FIS-4,2026-03-03,2026-03-11,8
+SOL-00833,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2026-03-03,2026-03-16,13
+SOL-00834,Psicología,Matutino,Asistió,RESP-PSI-1,2026-03-04,2026-03-23,19
+SOL-00835,Psicología,Matutino,Asistió,RESP-PSI-1,2026-03-04,2026-04-13,40
+SOL-00836,Fisioterapia,Matutino,No asistió,RESP-FIS-2,2026-03-04,2026-03-23,19
+SOL-00837,Psicología,Matutino,Asistió,RESP-PSI-2,2026-03-04,2026-03-23,19
+SOL-00838,Psicología,Matutino,Asistió,RESP-PSI-1,2026-03-04,2026-04-06,33
+SOL-00839,Fisioterapia,Vespertino,Asistió,RESP-FIS-3,2026-03-04,2026-03-16,12
+SOL-00840,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2026-03-06,2026-03-30,24
+SOL-00841,Nutrición,Matutino,Asistió,RESP-NUT-2,2026-03-06,2026-03-10,4
+SOL-00842,Psicología,Vespertino,Asistió,RESP-PSI-3,2026-03-06,2026-04-10,35
+SOL-00843,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2026-03-06,2026-03-18,12
+SOL-00844,Fisioterapia,Vespertino,Asistió,RESP-FIS-4,2026-03-09,2026-03-20,11
+SOL-00845,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-03-09,2026-03-16,7
+SOL-00846,Psicología,Vespertino,Asistió,RESP-PSI-2,2026-03-09,2026-04-06,28
+SOL-00847,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2026-03-09,2026-03-23,14
+SOL-00848,Psicología,Vespertino,Asistió,RESP-PSI-1,2026-03-10,2026-04-08,29
+SOL-00849,Nutrición,Matutino,Asistió,RESP-NUT-2,2026-03-10,2026-03-16,6
+SOL-00850,Psicología,Vespertino,Asistió,RESP-PSI-2,2026-03-11,2026-04-10,30
+SOL-00851,Nutrición,Matutino,No asistió,RESP-NUT-2,2026-03-11,2026-03-19,8
+SOL-00852,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-03-11,2026-03-19,8
+SOL-00853,Psicología,Matutino,Asistió,RESP-PSI-1,2026-03-11,2026-03-30,19
+SOL-00854,Psicología,Vespertino,Asistió,RESP-PSI-2,2026-03-11,2026-04-06,26
+SOL-00855,Nutrición,Vespertino,Asistió,RESP-NUT-3,2026-03-11,2026-03-23,12
+SOL-00856,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2026-03-12,2026-04-14,33
+SOL-00857,Psicología,Matutino,No asistió,RESP-PSI-1,2026-03-12,2026-04-10,29
+SOL-00858,Psicología,Matutino,No asistió,RESP-PSI-3,2026-03-12,2026-04-13,32
+SOL-00859,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2026-03-13,2026-04-23,41
+SOL-00860,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2026-03-13,2026-03-30,17
+SOL-00861,Psicología,Vespertino,Asistió,RESP-PSI-1,2026-03-13,2026-04-13,31
+SOL-00862,Psicología,Vespertino,Asistió,RESP-PSI-2,2026-03-16,2026-04-16,31
+SOL-00863,Psicología,Vespertino,Asistió,RESP-PSI-1,2026-03-16,2026-04-02,17
+SOL-00864,Fisioterapia,Matutino,Asistió,RESP-FIS-3,2026-03-17,2026-03-30,13
+SOL-00865,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-03-17,2026-03-24,7
+SOL-00866,Psicología,Vespertino,Asistió,RESP-PSI-1,2026-03-17,2026-04-16,30
+SOL-00867,Psicología,Vespertino,Asistió,RESP-PSI-2,2026-03-17,2026-04-09,23
+SOL-00868,Psicología,Matutino,Asistió,RESP-PSI-2,2026-03-18,2026-04-09,22
+SOL-00869,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-03-18,2026-03-30,12
+SOL-00870,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-03-19,2026-03-30,11
+SOL-00871,Psicología,Matutino,Asistió,RESP-PSI-3,2026-03-20,2026-04-09,20
+SOL-00872,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-03-20,2026-03-26,6
+SOL-00873,Psicología,Vespertino,No asistió,RESP-PSI-1,2026-03-20,2026-04-27,38
+SOL-00874,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2026-03-23,2026-04-13,21
+SOL-00875,Psicología,Vespertino,Asistió,RESP-PSI-1,2026-03-23,2026-04-06,14
+SOL-00876,Psicología,Vespertino,Asistió,RESP-PSI-1,2026-03-23,2026-04-14,22
+SOL-00877,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2026-03-23,2026-04-07,15
+SOL-00878,Nutrición,Matutino,Asistió,RESP-NUT-3,2026-03-23,2026-04-01,9
+SOL-00879,Psicología,Matutino,No asistió,RESP-PSI-1,2026-03-24,2026-04-22,29
+SOL-00880,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2026-03-25,2026-04-13,19
+SOL-00881,Fisioterapia,Matutino,No asistió,RESP-FIS-2,2026-03-25,2026-04-13,19
+SOL-00882,Psicología,Vespertino,Asistió,RESP-PSI-3,2026-03-26,2026-04-20,25
+SOL-00883,Psicología,Matutino,Asistió,RESP-PSI-3,2026-03-27,2026-04-13,17
+SOL-00884,Fisioterapia,Vespertino,Asistió,RESP-FIS-3,2026-03-30,2026-04-14,15
+SOL-00885,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-03-30,2026-04-06,7
+SOL-00886,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2026-03-30,2026-04-13,14
+SOL-00887,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2026-03-31,2026-04-07,7
+SOL-00888,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-03-31,2026-04-06,6
+SOL-00889,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-03-31,2026-04-08,8
+SOL-00890,Psicología,Matutino,Asistió,RESP-PSI-3,2026-03-31,2026-04-20,20
+SOL-00891,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-04-01,2026-04-07,6
+SOL-00892,Psicología,Vespertino,Asistió,RESP-PSI-1,2026-04-01,2026-04-30,29
+SOL-00893,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-04-02,2026-04-08,6
+SOL-00894,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-04-02,2026-04-06,4
+SOL-00895,Psicología,Matutino,Asistió,RESP-PSI-1,2026-04-02,2026-04-21,19
+SOL-00896,Psicología,Matutino,Asistió,RESP-PSI-2,2026-04-03,2026-04-30,27
+SOL-00897,Nutrición,Vespertino,Asistió,RESP-NUT-2,2026-04-03,2026-04-20,17
+SOL-00898,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-04-03,2026-04-13,10
+SOL-00899,Nutrición,Matutino,Asistió,RESP-NUT-2,2026-04-03,2026-04-07,4
+SOL-00900,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2026-04-06,2026-04-20,14
+SOL-00901,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2026-04-06,2026-04-24,18
+SOL-00902,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-04-06,2026-04-13,7
+SOL-00903,Nutrición,Vespertino,Asistió,RESP-NUT-2,2026-04-06,2026-04-16,10
+SOL-00904,Fisioterapia,Matutino,No asistió,RESP-FIS-3,2026-04-06,2026-04-16,10
+SOL-00905,Psicología,Vespertino,No asistió,RESP-PSI-1,2026-04-07,2026-05-04,27
+SOL-00906,Psicología,Matutino,Asistió,RESP-PSI-2,2026-04-08,2026-05-04,26
+SOL-00907,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2026-04-09,2026-04-28,19
+SOL-00908,Nutrición,Matutino,Asistió,RESP-NUT-3,2026-04-10,2026-04-15,5
+SOL-00909,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-04-10,2026-04-17,7
+SOL-00910,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-04-10,2026-04-13,3
+SOL-00911,Psicología,Matutino,Asistió,RESP-PSI-1,2026-04-13,2026-04-30,17
+SOL-00912,Psicología,Matutino,Asistió,RESP-PSI-1,2026-04-14,2026-05-01,17
+SOL-00913,Psicología,Vespertino,Asistió,RESP-PSI-3,2026-04-15,2026-05-04,19
+SOL-00914,Psicología,Matutino,Asistió,RESP-PSI-1,2026-04-15,2026-05-07,22
+SOL-00915,Psicología,Matutino,No asistió,RESP-PSI-3,2026-04-15,2026-05-06,21
+SOL-00916,Psicología,Matutino,No asistió,RESP-PSI-1,2026-04-15,2026-04-27,12
+SOL-00917,Nutrición,Vespertino,Asistió,RESP-NUT-3,2026-04-16,2026-04-27,11
+SOL-00918,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-04-16,2026-04-22,6
+SOL-00919,Nutrición,Vespertino,Asistió,RESP-NUT-2,2026-04-16,2026-04-27,11
+SOL-00920,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2026-04-17,2026-04-27,10
+SOL-00921,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-04-17,2026-04-24,7
+SOL-00922,Psicología,Matutino,Asistió,RESP-PSI-1,2026-04-20,2026-05-11,21
+SOL-00923,Psicología,Matutino,No asistió,RESP-PSI-1,2026-04-20,2026-05-13,23
+SOL-00924,Fisioterapia,Matutino,No asistió,RESP-FIS-3,2026-04-20,2026-05-05,15
+SOL-00925,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-04-20,2026-04-27,7
+SOL-00926,Nutrición,Matutino,Asistió,RESP-NUT-2,2026-04-20,2026-04-24,4
+SOL-00927,Nutrición,Matutino,Asistió,RESP-NUT-3,2026-04-20,2026-04-24,4
+SOL-00928,Psicología,Vespertino,Asistió,RESP-PSI-1,2026-04-21,2026-05-11,20
+SOL-00929,Fisioterapia,Matutino,Asistió,RESP-FIS-4,2026-04-21,2026-05-05,14
+SOL-00930,Psicología,Matutino,Asistió,RESP-PSI-2,2026-04-21,2026-05-08,17
+SOL-00931,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-04-21,2026-05-01,10
+SOL-00932,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2026-04-21,2026-05-06,15
+SOL-00933,Fisioterapia,Vespertino,Asistió,RESP-FIS-4,2026-04-21,2026-05-04,13
+SOL-00934,Psicología,Vespertino,Asistió,RESP-PSI-1,2026-04-22,2026-05-14,22
+SOL-00935,Psicología,Vespertino,Asistió,RESP-PSI-2,2026-04-22,2026-05-18,26
+SOL-00936,Nutrición,Matutino,No asistió,RESP-NUT-2,2026-04-22,2026-04-30,8
+SOL-00937,Psicología,Matutino,Asistió,RESP-PSI-3,2026-04-23,2026-06-03,41
+SOL-00938,Nutrición,Vespertino,Asistió,RESP-NUT-2,2026-04-24,2026-04-30,6
+SOL-00939,Psicología,Matutino,Asistió,RESP-PSI-1,2026-04-24,2026-05-14,20
+SOL-00940,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-04-27,2026-05-05,8
+SOL-00941,Nutrición,Matutino,No asistió,RESP-NUT-1,2026-04-27,2026-05-04,7
+SOL-00942,Psicología,Matutino,Asistió,RESP-PSI-1,2026-04-28,2026-05-18,20
+SOL-00943,Nutrición,Matutino,No asistió,RESP-NUT-1,2026-04-28,2026-05-04,6
+SOL-00944,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2026-04-28,2026-05-11,13
+SOL-00945,Fisioterapia,Vespertino,Asistió,RESP-FIS-3,2026-04-28,2026-05-11,13
+SOL-00946,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-04-29,2026-05-04,5
+SOL-00947,Psicología,Matutino,Asistió,RESP-PSI-1,2026-04-29,2026-05-15,16
+SOL-00948,Psicología,Vespertino,Asistió,RESP-PSI-2,2026-04-29,2026-05-18,19
+SOL-00949,Psicología,Matutino,Asistió,RESP-PSI-2,2026-04-30,2026-05-26,26
+SOL-00950,Nutrición,Vespertino,Asistió,RESP-NUT-2,2026-04-30,2026-05-11,11
+SOL-00951,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2026-04-30,2026-05-12,12
+SOL-00952,Nutrición,Matutino,No asistió,RESP-NUT-1,2026-05-01,2026-05-07,6
+SOL-00953,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-05-01,2026-05-05,4
+SOL-00954,Nutrición,Vespertino,Asistió,RESP-NUT-2,2026-05-01,2026-05-08,7
+SOL-00955,Psicología,Vespertino,No asistió,RESP-PSI-1,2026-05-04,2026-06-01,28
+SOL-00956,Psicología,Vespertino,Asistió,RESP-PSI-2,2026-05-05,2026-06-08,34
+SOL-00957,Psicología,Vespertino,No asistió,RESP-PSI-2,2026-05-06,2026-05-25,19
+SOL-00958,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2026-05-06,2026-05-26,20
+SOL-00959,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2026-05-06,2026-05-15,9
+SOL-00960,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2026-05-08,2026-05-18,10
+SOL-00961,Fisioterapia,Vespertino,Asistió,RESP-FIS-2,2026-05-08,2026-05-29,21
+SOL-00962,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2026-05-08,2026-06-02,25
+SOL-00963,Nutrición,Vespertino,Asistió,RESP-NUT-2,2026-05-11,2026-05-21,10
+SOL-00964,Nutrición,Matutino,Asistió,RESP-NUT-2,2026-05-11,2026-05-18,7
+SOL-00965,Psicología,Vespertino,No asistió,RESP-PSI-1,2026-05-11,2026-05-22,11
+SOL-00966,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2026-05-12,2026-05-19,7
+SOL-00967,Psicología,Vespertino,Asistió,RESP-PSI-1,2026-05-12,2026-06-08,27
+SOL-00968,Nutrición,Vespertino,Asistió,RESP-NUT-2,2026-05-12,2026-05-19,7
+SOL-00969,Fisioterapia,Matutino,Asistió,RESP-FIS-1,2026-05-12,2026-05-22,10
+SOL-00970,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-05-13,2026-05-20,7
+SOL-00971,Nutrición,Matutino,Asistió,RESP-NUT-2,2026-05-13,2026-05-20,7
+SOL-00972,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-05-14,2026-05-25,11
+SOL-00973,Nutrición,Vespertino,Asistió,RESP-NUT-1,2026-05-14,2026-05-22,8
+SOL-00974,Psicología,Matutino,Asistió,RESP-PSI-3,2026-05-14,2026-06-15,32
+SOL-00975,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-05-14,2026-05-21,7
+SOL-00976,Psicología,Matutino,Asistió,RESP-PSI-1,2026-05-15,2026-06-04,20
+SOL-00977,Fisioterapia,Matutino,Asistió,RESP-FIS-2,2026-05-15,2026-06-04,20
+SOL-00978,Fisioterapia,Vespertino,Asistió,RESP-FIS-1,2026-05-15,2026-05-26,11
+SOL-00979,Fisioterapia,Vespertino,Asistió,RESP-FIS-4,2026-05-18,2026-06-30,43
+SOL-00980,Nutrición,Matutino,Asistió,RESP-NUT-2,2026-05-18,2026-05-26,8
+SOL-00981,Psicología,Vespertino,No asistió,RESP-PSI-1,2026-05-19,2026-06-16,28
+SOL-00982,Psicología,Matutino,Asistió,RESP-PSI-1,2026-05-19,2026-06-15,27
+SOL-00983,Psicología,Vespertino,Asistió,RESP-PSI-2,2026-05-19,2026-07-06,48
+SOL-00984,Fisioterapia,Matutino,Asistió,RESP-FIS-4,2026-05-20,2026-06-08,19
+SOL-00985,Nutrición,Vespertino,Asistió,RESP-NUT-2,2026-05-20,2026-05-25,5
+SOL-00986,Psicología,Vespertino,Asistió,RESP-PSI-1,2026-05-20,2026-06-29,40
+SOL-00987,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-05-20,2026-05-26,6
+SOL-00988,Nutrición,Vespertino,Asistió,RESP-NUT-3,2026-05-20,2026-05-28,8
+SOL-00989,Nutrición,Vespertino,Asistió,RESP-NUT-3,2026-05-21,2026-05-26,5
+SOL-00990,Psicología,Matutino,Asistió,RESP-PSI-1,2026-05-21,2026-06-15,25
+SOL-00991,Psicología,Matutino,Asistió,RESP-PSI-1,2026-05-21,2026-06-08,18
+SOL-00992,Psicología,Vespertino,Asistió,RESP-PSI-2,2026-05-21,2026-06-15,25
+SOL-00993,Psicología,Matutino,Asistió,RESP-PSI-1,2026-05-21,2026-06-09,19
+SOL-00994,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-05-21,2026-06-04,14
+SOL-00995,Psicología,Matutino,No asistió,RESP-PSI-3,2026-05-22,2026-07-03,42
+SOL-00996,Fisioterapia,Vespertino,No asistió,RESP-FIS-1,2026-05-22,2026-06-08,17
+SOL-00997,Psicología,Matutino,Asistió,RESP-PSI-1,2026-05-25,2026-06-15,21
+SOL-00998,Nutrición,Matutino,Asistió,RESP-NUT-2,2026-05-26,2026-06-01,6
+SOL-00999,Psicología,Vespertino,No asistió,RESP-PSI-1,2026-05-26,2026-07-01,36
+SOL-01000,Nutrición,Matutino,Asistió,RESP-NUT-1,2026-05-26,2026-06-01,6
+SOL-01001,Fisioterapia,Vespertino,,,2026-04-27,,
+SOL-01002,Fisioterapia,Vespertino,,,2026-04-27,,
+SOL-01003,Fisioterapia,Vespertino,,,2026-04-27,,
+SOL-01004,Psicología,Matutino,,RESP-PSI-1,2026-04-27,,
+SOL-01005,Nutrición,Vespertino,,RESP-NUT-1,2026-04-28,,
+SOL-01006,Fisioterapia,Matutino,,RESP-FIS-1,2026-04-28,,
+SOL-01007,Fisioterapia,Matutino,,RESP-FIS-4,2026-04-28,,
+SOL-01008,Psicología,Matutino,,,2026-04-28,,
+SOL-01009,Nutrición,Matutino,,,2026-04-28,,
+SOL-01010,Nutrición,Matutino,,RESP-NUT-1,2026-04-29,,
+SOL-01011,Nutrición,Matutino,,RESP-NUT-1,2026-04-30,,
+SOL-01012,Psicología,Matutino,,,2026-04-30,,
+SOL-01013,Psicología,Matutino,,RESP-PSI-1,2026-04-30,,
+SOL-01014,Nutrición,Vespertino,,,2026-05-01,,
+SOL-01015,Fisioterapia,Matutino,,RESP-FIS-2,2026-05-01,,
+SOL-01016,Psicología,Vespertino,,,2026-05-01,,
+SOL-01017,Psicología,Matutino,,RESP-PSI-2,2026-05-01,,
+SOL-01018,Fisioterapia,Matutino,,RESP-FIS-2,2026-05-01,,
+SOL-01019,Nutrición,Matutino,,RESP-NUT-2,2026-05-01,,
+SOL-01020,Fisioterapia,Vespertino,,,2026-05-04,,
+SOL-01021,Psicología,Matutino,,,2026-05-04,,
+SOL-01022,Nutrición,Matutino,,RESP-NUT-1,2026-05-04,,
+SOL-01023,Nutrición,Matutino,,,2026-05-05,,
+SOL-01024,Fisioterapia,Matutino,,RESP-FIS-2,2026-05-05,,
+SOL-01025,Nutrición,Vespertino,,RESP-NUT-1,2026-05-05,,
+SOL-01026,Psicología,Matutino,,RESP-PSI-2,2026-05-06,,
+SOL-01027,Fisioterapia,Vespertino,,,2026-05-06,,
+SOL-01028,Psicología,Matutino,,RESP-PSI-1,2026-05-07,,
+SOL-01029,Psicología,Vespertino,,,2026-05-08,,
+SOL-01030,Psicología,Matutino,,RESP-PSI-3,2026-05-08,,
+SOL-01031,Nutrición,Matutino,,,2026-05-08,,
+SOL-01032,Fisioterapia,Matutino,,,2026-05-11,,
+SOL-01033,Nutrición,Matutino,,RESP-NUT-1,2026-05-12,,
+SOL-01034,Psicología,Matutino,,,2026-05-12,,
+SOL-01035,Psicología,Vespertino,,,2026-05-13,,
+SOL-01036,Psicología,Vespertino,,RESP-PSI-2,2026-05-14,,
+SOL-01037,Fisioterapia,Matutino,,,2026-05-14,,
+SOL-01038,Psicología,Matutino,,RESP-PSI-3,2026-05-14,,
+SOL-01039,Nutrición,Vespertino,,,2026-05-14,,
+SOL-01040,Fisioterapia,Vespertino,,,2026-05-14,,
+SOL-01041,Nutrición,Vespertino,,,2026-05-15,,
+SOL-01042,Psicología,Vespertino,,RESP-PSI-3,2026-05-15,,
+SOL-01043,Psicología,Matutino,,,2026-05-18,,
+SOL-01044,Psicología,Matutino,,RESP-PSI-1,2026-05-18,,
+SOL-01045,Nutrición,Vespertino,,,2026-05-18,,
+SOL-01046,Psicología,Vespertino,,RESP-PSI-1,2026-05-19,,
+SOL-01047,Psicología,Vespertino,,RESP-PSI-3,2026-05-19,,
+SOL-01048,Psicología,Vespertino,,,2026-05-19,,
+SOL-01049,Nutrición,Matutino,,,2026-05-20,,
+SOL-01050,Nutrición,Vespertino,,RESP-NUT-2,2026-05-21,,
+SOL-01051,Psicología,Vespertino,,,2026-05-21,,
+SOL-01052,Nutrición,Vespertino,,,2026-05-21,,
+SOL-01053,Nutrición,Vespertino,,RESP-NUT-1,2026-05-21,,
+SOL-01054,Nutrición,Vespertino,,,2026-05-21,,
+SOL-01055,Psicología,Matutino,,RESP-PSI-2,2026-05-21,,
+SOL-01056,Nutrición,Vespertino,,RESP-NUT-3,2026-05-25,,
+SOL-01057,Psicología,Matutino,,RESP-PSI-2,2026-05-25,,
+SOL-01058,Psicología,Matutino,,,2026-05-25,,
+SOL-01059,Psicología,Matutino,,,2026-05-25,,
+SOL-01060,Nutrición,Vespertino,,,2026-05-26,,

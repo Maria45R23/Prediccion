@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Archivos cargados por la persona usuaria: nunca se guardan en el repositorio
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Modelos generados localmente. El modelo distribuido (sintético) SÍ se conserva
+# para que la aplicación funcione sin entrenar; cualquier otro modelo se ignora.
+models/*.joblib
+!models/modelo_espera.joblib
+
+# Configuración local con posibles credenciales
+.streamlit/secrets.toml
+
+# Temporales
+*.log
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+
+# Versión de entrega
+estado/
+paquetes/
+# Los modelos institucionales se derivan de datos reales: no se versionan
+models/institucional/
+# Áreas agregadas por el IAJU en cada equipo
+configuracion/
+build/
+dist/

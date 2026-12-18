@@ -1,0 +1,4 @@
+# Dependencias de DESARROLLO (pruebas). No las necesita el personal del IAJU.
+# Uso: python -m pip install -r requirements-dev.txt
+-r requirements.txt
+pytest==9.1.1
