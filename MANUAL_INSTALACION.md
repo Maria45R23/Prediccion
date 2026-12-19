@@ -89,3 +89,10 @@ Los archivos .bat no pudieron probarse en Windows durante el desarrollo (se trab
 ## 8. Desinstalar
 
 Cierre el sistema con `Cerrar.bat` y borre la carpeta. El sistema no deja archivos en otras ubicaciones; solo Streamlit puede crear una carpeta `.streamlit` en su perfil de usuario.
+
+## 9. Versión portable sin Python (Sistema_IAJU.exe)
+
+Para entregar el sistema a computadoras sin Python, el desarrollador ejecuta
+`Compilar.bat` (detalles en `EMPAQUETADO.md`) y entrega `entrega\Sistema_IAJU.zip`
+por USB siguiendo `LEEME_USB.txt`. Las secciones 2 a 6 de este manual solo aplican
+a la instalación con Python.

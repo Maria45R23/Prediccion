@@ -33,5 +33,10 @@ paquetes/
 models/institucional/
 # Áreas agregadas por el IAJU en cada equipo
 configuracion/
+
+# Empaquetado para Windows (Compilar.bat)
 build/
 dist/
+entrega/
+.venv_compilacion/
+*.spec.bak

@@ -12,22 +12,21 @@ SUPUESTOS PROVISIONALES (ver SUPUESTOS.md):
       hasta confirmar con el IAJU cómo los registran realmente.
 """
 import os
-import sys
 from pathlib import Path
 
 # ---------------------------------------------------------------- Rutas
 BASE_DIR = Path(__file__).resolve().parent
-# Datos que el sistema ESCRIBE (modelos institucionales y áreas agregadas).
-# En la versión .exe se guardan en la carpeta del usuario, para no depender de
-# permisos en la carpeta del programa ni perderse al actualizarlo.
-if getattr(sys, "frozen", False):
-    DATOS_ESCRIBIBLES_DIR = Path(os.environ.get("LOCALAPPDATA") or Path.home()) / "IAJU_Predictivo"
-else:
-    DATOS_ESCRIBIBLES_DIR = BASE_DIR
 DATA_DIR = BASE_DIR / "data"
 SYNTHETIC_DIR = DATA_DIR / "synthetic"
 UPLOADS_DIR = DATA_DIR / "uploads"
 MODELS_DIR = BASE_DIR / "models"
+# Carpeta donde se ESCRIBEN los datos persistentes (áreas adicionales y modelos
+# institucionales). Por defecto es la carpeta del proyecto (comportamiento
+# original). El ejecutable Sistema_IAJU.exe la cambia mediante IAJU_DATOS_DIR
+# para que esos datos queden fuera de la carpeta del programa.
+VARIABLE_ENTORNO_DATOS = "IAJU_DATOS_DIR"
+DATOS_DIR = (Path(os.environ[VARIABLE_ENTORNO_DATOS])
+             if os.environ.get(VARIABLE_ENTORNO_DATOS) else BASE_DIR)
 
 SYNTHETIC_CSV = SYNTHETIC_DIR / "solicitudes_sinteticas.csv"
 MODEL_PATH = MODELS_DIR / "modelo_espera.joblib"
@@ -104,7 +103,7 @@ SINONIMOS_VALORES = {
 # ejecución de la interfaz.
 AREAS_BASE = ("Nutrición", "Fisioterapia", "Psicología")
 AREAS = list(AREAS_BASE)
-CONFIG_DIR = DATOS_ESCRIBIBLES_DIR / "configuracion"
+CONFIG_DIR = DATOS_DIR / "configuracion"
 MAX_AREAS_ADICIONALES = 20
 TURNOS = ["Matutino", "Vespertino"]            # PROVISIONAL (S4)
 ASISTENCIA_VALORES = ["Asistió", "No asistió"]  # PROVISIONAL (S4)
@@ -149,7 +148,7 @@ MODO_INSTITUCIONAL = "institucional"
 MODO_POR_DEFECTO = MODO_INSTITUCIONAL
 VARIABLE_ENTORNO_MODO = "IAJU_MODO"
 
-INSTITUCIONAL_DIR = DATOS_ESCRIBIBLES_DIR / "models" / "institucional"
+INSTITUCIONAL_DIR = DATOS_DIR / "models" / "institucional"
 MODEL_PATH_INSTITUCIONAL = INSTITUCIONAL_DIR / "modelo_espera.joblib"
 RESPALDOS_DIR = INSTITUCIONAL_DIR / "respaldos"
 MAX_RESPALDOS = 10

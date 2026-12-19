@@ -1,0 +1,28 @@
+name: Compilar Sistema_IAJU (Windows)
+
+on:
+  push:
+    branches: [iaju-predictivo-exe]
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - name: Ejecutar Compilar.bat
+        shell: cmd
+        env:
+          IAJU_SIN_PAUSA: "1"
+        run: call Compilar.bat
+      - name: Registro de autoprueba
+        if: always()
+        shell: cmd
+        run: type "%TEMP%\IAJU_autoprueba\registros\arranque.log" 2>nul & type "%TEMP%\IAJU_autoprueba\registros\servidor.log" 2>nul & exit /b 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Sistema_IAJU
+          path: entrega/Sistema_IAJU.zip

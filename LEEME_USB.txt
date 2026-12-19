@@ -1,0 +1,50 @@
+SISTEMA IAJU - Analisis y prediccion de tiempos de espera
+Aplicacion portable para Windows 10/11 (64 bits)
+=====================================================================
+
+NO necesita instalar Python, bibliotecas ni usar CMD. No necesita internet.
+
+ENTREGA POR USB
+1. Copie el archivo Sistema_IAJU.zip a la memoria USB.
+2. En la computadora de destino, copie Sistema_IAJU.zip a "Documentos".
+   (No lo use directamente desde la USB: es mas lento y la USB puede retirarse.)
+3. Clic derecho sobre el ZIP > "Extraer todo..." > Extraer.
+   No abra el programa desde dentro del ZIP sin extraerlo.
+4. Abra la carpeta Sistema_IAJU y haga doble clic en Sistema_IAJU.exe.
+5. Opcional: clic derecho en Sistema_IAJU.exe > "Mostrar mas opciones" >
+   "Enviar a" > "Escritorio (crear acceso directo)".
+
+USO
+- "Abrir modo institucional": trabajo con datos reales del IAJU.
+- "Abrir modo demostracion": datos ficticios (sinteticos) para practicar.
+- El navegador se abre solo en http://127.0.0.1:8501 (solo en este equipo).
+- "Detener servidor": apaga el sistema web sin cerrar la ventana.
+- "Cerrar sistema": apaga todo. Cerrar la ventana con la X hace lo mismo.
+- Solo se permite una ventana del sistema abierta a la vez.
+
+PRIMERA VEZ
+Si aparece "Windows protegio su PC" (el programa no esta firmado
+digitalmente): "Mas informacion" > "Ejecutar de todas formas", solo si el
+ZIP lo entrego el responsable del proyecto. No desactive el antivirus.
+Si el Firewall pregunta, puede elegir "Cancelar": el sistema solo usa
+conexiones internas del propio equipo (127.0.0.1).
+
+DONDE SE GUARDAN LOS DATOS
+Areas adicionales, modelos institucionales y registros se guardan en:
+   %LOCALAPPDATA%\IAJU_Predictivo
+(escriba esa ruta en la barra del Explorador de archivos).
+- Respaldo: copie esa carpeta.
+- Actualizar el programa: borre la carpeta Sistema_IAJU anterior y extraiga
+  la nueva; los datos de esa ruta se conservan.
+- Los datos sinteticos de demostracion van dentro del programa y nunca se
+  mezclan con los institucionales.
+- Los archivos de solicitudes que se cargan NO se guardan.
+
+SI ALGO FALLA
+Revise los registros en %LOCALAPPDATA%\IAJU_Predictivo\registros
+  arranque.log  - ventana de control y arranque
+  servidor.log  - servidor del sistema
+y envieselos al responsable tecnico.
+
+AVISO: el modelo de demostracion es sintetico y no esta validado para
+produccion.
